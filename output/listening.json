@@ -1,0 +1,4569 @@
+{
+ "project": "music-listening",
+ "generated_at": "2026-12-21",
+ "source": "sample",
+ "kpis": [
+  {
+   "label": "Hours listened",
+   "value": 926,
+   "unit": "h",
+   "delta": null
+  },
+  {
+   "label": "Artists",
+   "value": 120,
+   "unit": "",
+   "delta": null
+  },
+  {
+   "label": "Longest streak",
+   "value": 39,
+   "unit": "days",
+   "delta": null
+  },
+  {
+   "label": "Skipped plays",
+   "value": 23.7,
+   "unit": "%",
+   "delta": null
+  }
+ ],
+ "charts": [
+  {
+   "id": "hours_by_year",
+   "type": "bar",
+   "title": "Hours by year",
+   "x": "year",
+   "series": [
+    {
+     "key": "hours",
+     "label": "Hours"
+    }
+   ],
+   "filter_key": null,
+   "data": [
+    {
+     "year": 2022,
+     "hours": 216.6
+    },
+    {
+     "year": 2023,
+     "hours": 234.7
+    },
+    {
+     "year": 2024,
+     "hours": 236.2
+    },
+    {
+     "year": 2025,
+     "hours": 238.8
+    }
+   ]
+  },
+  {
+   "id": "hours_by_month",
+   "type": "bar",
+   "title": "Hours by month",
+   "x": "month",
+   "series": [
+    {
+     "key": "hours",
+     "label": "Hours"
+    }
+   ],
+   "filter_key": "year",
+   "data": [
+    {
+     "year": 2022,
+     "month": 1,
+     "hours": 17.1
+    },
+    {
+     "year": 2022,
+     "month": 2,
+     "hours": 17.7
+    },
+    {
+     "year": 2022,
+     "month": 3,
+     "hours": 21.7
+    },
+    {
+     "year": 2022,
+     "month": 4,
+     "hours": 18.6
+    },
+    {
+     "year": 2022,
+     "month": 5,
+     "hours": 20.7
+    },
+    {
+     "year": 2022,
+     "month": 6,
+     "hours": 19.5
+    },
+    {
+     "year": 2022,
+     "month": 7,
+     "hours": 11.8
+    },
+    {
+     "year": 2022,
+     "month": 8,
+     "hours": 17.2
+    },
+    {
+     "year": 2022,
+     "month": 9,
+     "hours": 17.7
+    },
+    {
+     "year": 2022,
+     "month": 10,
+     "hours": 15.9
+    },
+    {
+     "year": 2022,
+     "month": 11,
+     "hours": 16.8
+    },
+    {
+     "year": 2022,
+     "month": 12,
+     "hours": 21.8
+    },
+    {
+     "year": 2023,
+     "month": 1,
+     "hours": 19.7
+    },
+    {
+     "year": 2023,
+     "month": 2,
+     "hours": 16.9
+    },
+    {
+     "year": 2023,
+     "month": 3,
+     "hours": 19.6
+    },
+    {
+     "year": 2023,
+     "month": 4,
+     "hours": 19.2
+    },
+    {
+     "year": 2023,
+     "month": 5,
+     "hours": 20.6
+    },
+    {
+     "year": 2023,
+     "month": 6,
+     "hours": 20.6
+    },
+    {
+     "year": 2023,
+     "month": 7,
+     "hours": 24.8
+    },
+    {
+     "year": 2023,
+     "month": 8,
+     "hours": 19.1
+    },
+    {
+     "year": 2023,
+     "month": 9,
+     "hours": 18.8
+    },
+    {
+     "year": 2023,
+     "month": 10,
+     "hours": 17.7
+    },
+    {
+     "year": 2023,
+     "month": 11,
+     "hours": 19.1
+    },
+    {
+     "year": 2023,
+     "month": 12,
+     "hours": 18.5
+    },
+    {
+     "year": 2024,
+     "month": 1,
+     "hours": 19.0
+    },
+    {
+     "year": 2024,
+     "month": 2,
+     "hours": 17.8
+    },
+    {
+     "year": 2024,
+     "month": 3,
+     "hours": 20.6
+    },
+    {
+     "year": 2024,
+     "month": 4,
+     "hours": 17.2
+    },
+    {
+     "year": 2024,
+     "month": 5,
+     "hours": 26.2
+    },
+    {
+     "year": 2024,
+     "month": 6,
+     "hours": 16.6
+    },
+    {
+     "year": 2024,
+     "month": 7,
+     "hours": 18.3
+    },
+    {
+     "year": 2024,
+     "month": 8,
+     "hours": 19.1
+    },
+    {
+     "year": 2024,
+     "month": 9,
+     "hours": 21.3
+    },
+    {
+     "year": 2024,
+     "month": 10,
+     "hours": 22.4
+    },
+    {
+     "year": 2024,
+     "month": 11,
+     "hours": 19.9
+    },
+    {
+     "year": 2024,
+     "month": 12,
+     "hours": 17.9
+    },
+    {
+     "year": 2025,
+     "month": 1,
+     "hours": 17.9
+    },
+    {
+     "year": 2025,
+     "month": 2,
+     "hours": 13.9
+    },
+    {
+     "year": 2025,
+     "month": 3,
+     "hours": 17.3
+    },
+    {
+     "year": 2025,
+     "month": 4,
+     "hours": 24.7
+    },
+    {
+     "year": 2025,
+     "month": 5,
+     "hours": 21.3
+    },
+    {
+     "year": 2025,
+     "month": 6,
+     "hours": 25.2
+    },
+    {
+     "year": 2025,
+     "month": 7,
+     "hours": 17.8
+    },
+    {
+     "year": 2025,
+     "month": 8,
+     "hours": 18.7
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "hours": 21.6
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "hours": 17.2
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "hours": 17.9
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "hours": 25.3
+    }
+   ]
+  },
+  {
+   "id": "heatmap",
+   "type": "heatmap",
+   "title": "When I listen (hours by weekday and hour)",
+   "x": "hour",
+   "series": [
+    {
+     "key": "hours",
+     "label": "Hours"
+    }
+   ],
+   "filter_key": "year",
+   "data": [
+    {
+     "year": 2022,
+     "weekday": "Mon",
+     "hour": 0,
+     "hours": 0.7
+    },
+    {
+     "year": 2022,
+     "weekday": "Mon",
+     "hour": 3,
+     "hours": 0.6
+    },
+    {
+     "year": 2022,
+     "weekday": "Mon",
+     "hour": 4,
+     "hours": 0.5
+    },
+    {
+     "year": 2022,
+     "weekday": "Mon",
+     "hour": 7,
+     "hours": 0.2
+    },
+    {
+     "year": 2022,
+     "weekday": "Mon",
+     "hour": 8,
+     "hours": 0.8
+    },
+    {
+     "year": 2022,
+     "weekday": "Mon",
+     "hour": 9,
+     "hours": 2.1
+    },
+    {
+     "year": 2022,
+     "weekday": "Mon",
+     "hour": 10,
+     "hours": 2.7
+    },
+    {
+     "year": 2022,
+     "weekday": "Mon",
+     "hour": 11,
+     "hours": 0.4
+    },
+    {
+     "year": 2022,
+     "weekday": "Mon",
+     "hour": 12,
+     "hours": 0.3
+    },
+    {
+     "year": 2022,
+     "weekday": "Mon",
+     "hour": 13,
+     "hours": 1.2
+    },
+    {
+     "year": 2022,
+     "weekday": "Mon",
+     "hour": 14,
+     "hours": 1.8
+    },
+    {
+     "year": 2022,
+     "weekday": "Mon",
+     "hour": 15,
+     "hours": 3.0
+    },
+    {
+     "year": 2022,
+     "weekday": "Mon",
+     "hour": 16,
+     "hours": 1.1
+    },
+    {
+     "year": 2022,
+     "weekday": "Mon",
+     "hour": 17,
+     "hours": 1.4
+    },
+    {
+     "year": 2022,
+     "weekday": "Mon",
+     "hour": 18,
+     "hours": 2.9
+    },
+    {
+     "year": 2022,
+     "weekday": "Mon",
+     "hour": 19,
+     "hours": 3.7
+    },
+    {
+     "year": 2022,
+     "weekday": "Mon",
+     "hour": 20,
+     "hours": 1.7
+    },
+    {
+     "year": 2022,
+     "weekday": "Mon",
+     "hour": 21,
+     "hours": 0.6
+    },
+    {
+     "year": 2022,
+     "weekday": "Mon",
+     "hour": 22,
+     "hours": 1.6
+    },
+    {
+     "year": 2022,
+     "weekday": "Mon",
+     "hour": 23,
+     "hours": 2.4
+    },
+    {
+     "year": 2022,
+     "weekday": "Tue",
+     "hour": 0,
+     "hours": 0.5
+    },
+    {
+     "year": 2022,
+     "weekday": "Tue",
+     "hour": 1,
+     "hours": 0.7
+    },
+    {
+     "year": 2022,
+     "weekday": "Tue",
+     "hour": 6,
+     "hours": 0.2
+    },
+    {
+     "year": 2022,
+     "weekday": "Tue",
+     "hour": 8,
+     "hours": 0.5
+    },
+    {
+     "year": 2022,
+     "weekday": "Tue",
+     "hour": 9,
+     "hours": 3.8
+    },
+    {
+     "year": 2022,
+     "weekday": "Tue",
+     "hour": 10,
+     "hours": 2.7
+    },
+    {
+     "year": 2022,
+     "weekday": "Tue",
+     "hour": 11,
+     "hours": 3.0
+    },
+    {
+     "year": 2022,
+     "weekday": "Tue",
+     "hour": 12,
+     "hours": 0.9
+    },
+    {
+     "year": 2022,
+     "weekday": "Tue",
+     "hour": 13,
+     "hours": 1.3
+    },
+    {
+     "year": 2022,
+     "weekday": "Tue",
+     "hour": 14,
+     "hours": 1.1
+    },
+    {
+     "year": 2022,
+     "weekday": "Tue",
+     "hour": 15,
+     "hours": 2.6
+    },
+    {
+     "year": 2022,
+     "weekday": "Tue",
+     "hour": 16,
+     "hours": 0.8
+    },
+    {
+     "year": 2022,
+     "weekday": "Tue",
+     "hour": 17,
+     "hours": 1.8
+    },
+    {
+     "year": 2022,
+     "weekday": "Tue",
+     "hour": 18,
+     "hours": 1.4
+    },
+    {
+     "year": 2022,
+     "weekday": "Tue",
+     "hour": 19,
+     "hours": 2.2
+    },
+    {
+     "year": 2022,
+     "weekday": "Tue",
+     "hour": 20,
+     "hours": 3.0
+    },
+    {
+     "year": 2022,
+     "weekday": "Tue",
+     "hour": 21,
+     "hours": 3.2
+    },
+    {
+     "year": 2022,
+     "weekday": "Tue",
+     "hour": 22,
+     "hours": 1.7
+    },
+    {
+     "year": 2022,
+     "weekday": "Tue",
+     "hour": 23,
+     "hours": 2.8
+    },
+    {
+     "year": 2022,
+     "weekday": "Wed",
+     "hour": 0,
+     "hours": 1.0
+    },
+    {
+     "year": 2022,
+     "weekday": "Wed",
+     "hour": 3,
+     "hours": 0.3
+    },
+    {
+     "year": 2022,
+     "weekday": "Wed",
+     "hour": 4,
+     "hours": 0.4
+    },
+    {
+     "year": 2022,
+     "weekday": "Wed",
+     "hour": 7,
+     "hours": 0.8
+    },
+    {
+     "year": 2022,
+     "weekday": "Wed",
+     "hour": 8,
+     "hours": 1.6
+    },
+    {
+     "year": 2022,
+     "weekday": "Wed",
+     "hour": 9,
+     "hours": 4.1
+    },
+    {
+     "year": 2022,
+     "weekday": "Wed",
+     "hour": 10,
+     "hours": 2.9
+    },
+    {
+     "year": 2022,
+     "weekday": "Wed",
+     "hour": 11,
+     "hours": 1.4
+    },
+    {
+     "year": 2022,
+     "weekday": "Wed",
+     "hour": 12,
+     "hours": 1.0
+    },
+    {
+     "year": 2022,
+     "weekday": "Wed",
+     "hour": 13,
+     "hours": 0.8
+    },
+    {
+     "year": 2022,
+     "weekday": "Wed",
+     "hour": 14,
+     "hours": 2.0
+    },
+    {
+     "year": 2022,
+     "weekday": "Wed",
+     "hour": 15,
+     "hours": 1.6
+    },
+    {
+     "year": 2022,
+     "weekday": "Wed",
+     "hour": 16,
+     "hours": 1.3
+    },
+    {
+     "year": 2022,
+     "weekday": "Wed",
+     "hour": 17,
+     "hours": 2.2
+    },
+    {
+     "year": 2022,
+     "weekday": "Wed",
+     "hour": 18,
+     "hours": 1.2
+    },
+    {
+     "year": 2022,
+     "weekday": "Wed",
+     "hour": 19,
+     "hours": 1.6
+    },
+    {
+     "year": 2022,
+     "weekday": "Wed",
+     "hour": 20,
+     "hours": 0.4
+    },
+    {
+     "year": 2022,
+     "weekday": "Wed",
+     "hour": 21,
+     "hours": 0.9
+    },
+    {
+     "year": 2022,
+     "weekday": "Wed",
+     "hour": 22,
+     "hours": 2.6
+    },
+    {
+     "year": 2022,
+     "weekday": "Wed",
+     "hour": 23,
+     "hours": 1.5
+    },
+    {
+     "year": 2022,
+     "weekday": "Thu",
+     "hour": 0,
+     "hours": 0.2
+    },
+    {
+     "year": 2022,
+     "weekday": "Thu",
+     "hour": 1,
+     "hours": 0.2
+    },
+    {
+     "year": 2022,
+     "weekday": "Thu",
+     "hour": 2,
+     "hours": 0.3
+    },
+    {
+     "year": 2022,
+     "weekday": "Thu",
+     "hour": 3,
+     "hours": 0.9
+    },
+    {
+     "year": 2022,
+     "weekday": "Thu",
+     "hour": 7,
+     "hours": 1.7
+    },
+    {
+     "year": 2022,
+     "weekday": "Thu",
+     "hour": 8,
+     "hours": 1.0
+    },
+    {
+     "year": 2022,
+     "weekday": "Thu",
+     "hour": 9,
+     "hours": 2.1
+    },
+    {
+     "year": 2022,
+     "weekday": "Thu",
+     "hour": 10,
+     "hours": 1.4
+    },
+    {
+     "year": 2022,
+     "weekday": "Thu",
+     "hour": 11,
+     "hours": 3.8
+    },
+    {
+     "year": 2022,
+     "weekday": "Thu",
+     "hour": 12,
+     "hours": 1.3
+    },
+    {
+     "year": 2022,
+     "weekday": "Thu",
+     "hour": 13,
+     "hours": 2.1
+    },
+    {
+     "year": 2022,
+     "weekday": "Thu",
+     "hour": 14,
+     "hours": 0.4
+    },
+    {
+     "year": 2022,
+     "weekday": "Thu",
+     "hour": 15,
+     "hours": 0.4
+    },
+    {
+     "year": 2022,
+     "weekday": "Thu",
+     "hour": 17,
+     "hours": 2.1
+    },
+    {
+     "year": 2022,
+     "weekday": "Thu",
+     "hour": 18,
+     "hours": 1.8
+    },
+    {
+     "year": 2022,
+     "weekday": "Thu",
+     "hour": 19,
+     "hours": 2.2
+    },
+    {
+     "year": 2022,
+     "weekday": "Thu",
+     "hour": 20,
+     "hours": 1.9
+    },
+    {
+     "year": 2022,
+     "weekday": "Thu",
+     "hour": 21,
+     "hours": 2.7
+    },
+    {
+     "year": 2022,
+     "weekday": "Thu",
+     "hour": 22,
+     "hours": 1.1
+    },
+    {
+     "year": 2022,
+     "weekday": "Thu",
+     "hour": 23,
+     "hours": 1.3
+    },
+    {
+     "year": 2022,
+     "weekday": "Fri",
+     "hour": 0,
+     "hours": 2.2
+    },
+    {
+     "year": 2022,
+     "weekday": "Fri",
+     "hour": 1,
+     "hours": 0.7
+    },
+    {
+     "year": 2022,
+     "weekday": "Fri",
+     "hour": 2,
+     "hours": 0.3
+    },
+    {
+     "year": 2022,
+     "weekday": "Fri",
+     "hour": 3,
+     "hours": 0.1
+    },
+    {
+     "year": 2022,
+     "weekday": "Fri",
+     "hour": 6,
+     "hours": 0.1
+    },
+    {
+     "year": 2022,
+     "weekday": "Fri",
+     "hour": 7,
+     "hours": 0.2
+    },
+    {
+     "year": 2022,
+     "weekday": "Fri",
+     "hour": 8,
+     "hours": 0.7
+    },
+    {
+     "year": 2022,
+     "weekday": "Fri",
+     "hour": 9,
+     "hours": 1.7
+    },
+    {
+     "year": 2022,
+     "weekday": "Fri",
+     "hour": 10,
+     "hours": 0.2
+    },
+    {
+     "year": 2022,
+     "weekday": "Fri",
+     "hour": 11,
+     "hours": 0.7
+    },
+    {
+     "year": 2022,
+     "weekday": "Fri",
+     "hour": 12,
+     "hours": 1.9
+    },
+    {
+     "year": 2022,
+     "weekday": "Fri",
+     "hour": 13,
+     "hours": 1.5
+    },
+    {
+     "year": 2022,
+     "weekday": "Fri",
+     "hour": 14,
+     "hours": 2.0
+    },
+    {
+     "year": 2022,
+     "weekday": "Fri",
+     "hour": 15,
+     "hours": 0.6
+    },
+    {
+     "year": 2022,
+     "weekday": "Fri",
+     "hour": 16,
+     "hours": 2.3
+    },
+    {
+     "year": 2022,
+     "weekday": "Fri",
+     "hour": 17,
+     "hours": 2.3
+    },
+    {
+     "year": 2022,
+     "weekday": "Fri",
+     "hour": 18,
+     "hours": 2.4
+    },
+    {
+     "year": 2022,
+     "weekday": "Fri",
+     "hour": 19,
+     "hours": 2.6
+    },
+    {
+     "year": 2022,
+     "weekday": "Fri",
+     "hour": 20,
+     "hours": 1.6
+    },
+    {
+     "year": 2022,
+     "weekday": "Fri",
+     "hour": 21,
+     "hours": 2.4
+    },
+    {
+     "year": 2022,
+     "weekday": "Fri",
+     "hour": 22,
+     "hours": 0.2
+    },
+    {
+     "year": 2022,
+     "weekday": "Fri",
+     "hour": 23,
+     "hours": 0.3
+    },
+    {
+     "year": 2022,
+     "weekday": "Sat",
+     "hour": 0,
+     "hours": 1.4
+    },
+    {
+     "year": 2022,
+     "weekday": "Sat",
+     "hour": 1,
+     "hours": 1.2
+    },
+    {
+     "year": 2022,
+     "weekday": "Sat",
+     "hour": 2,
+     "hours": 0.2
+    },
+    {
+     "year": 2022,
+     "weekday": "Sat",
+     "hour": 6,
+     "hours": 0.6
+    },
+    {
+     "year": 2022,
+     "weekday": "Sat",
+     "hour": 7,
+     "hours": 2.2
+    },
+    {
+     "year": 2022,
+     "weekday": "Sat",
+     "hour": 8,
+     "hours": 2.7
+    },
+    {
+     "year": 2022,
+     "weekday": "Sat",
+     "hour": 9,
+     "hours": 2.6
+    },
+    {
+     "year": 2022,
+     "weekday": "Sat",
+     "hour": 10,
+     "hours": 2.0
+    },
+    {
+     "year": 2022,
+     "weekday": "Sat",
+     "hour": 11,
+     "hours": 2.3
+    },
+    {
+     "year": 2022,
+     "weekday": "Sat",
+     "hour": 12,
+     "hours": 0.8
+    },
+    {
+     "year": 2022,
+     "weekday": "Sat",
+     "hour": 13,
+     "hours": 1.5
+    },
+    {
+     "year": 2022,
+     "weekday": "Sat",
+     "hour": 14,
+     "hours": 2.6
+    },
+    {
+     "year": 2022,
+     "weekday": "Sat",
+     "hour": 15,
+     "hours": 0.4
+    },
+    {
+     "year": 2022,
+     "weekday": "Sat",
+     "hour": 16,
+     "hours": 1.6
+    },
+    {
+     "year": 2022,
+     "weekday": "Sat",
+     "hour": 17,
+     "hours": 0.6
+    },
+    {
+     "year": 2022,
+     "weekday": "Sat",
+     "hour": 18,
+     "hours": 2.4
+    },
+    {
+     "year": 2022,
+     "weekday": "Sat",
+     "hour": 19,
+     "hours": 3.1
+    },
+    {
+     "year": 2022,
+     "weekday": "Sat",
+     "hour": 20,
+     "hours": 0.9
+    },
+    {
+     "year": 2022,
+     "weekday": "Sat",
+     "hour": 21,
+     "hours": 2.1
+    },
+    {
+     "year": 2022,
+     "weekday": "Sat",
+     "hour": 22,
+     "hours": 1.4
+    },
+    {
+     "year": 2022,
+     "weekday": "Sat",
+     "hour": 23,
+     "hours": 1.2
+    },
+    {
+     "year": 2022,
+     "weekday": "Sun",
+     "hour": 0,
+     "hours": 1.0
+    },
+    {
+     "year": 2022,
+     "weekday": "Sun",
+     "hour": 8,
+     "hours": 0.5
+    },
+    {
+     "year": 2022,
+     "weekday": "Sun",
+     "hour": 9,
+     "hours": 0.5
+    },
+    {
+     "year": 2022,
+     "weekday": "Sun",
+     "hour": 10,
+     "hours": 1.3
+    },
+    {
+     "year": 2022,
+     "weekday": "Sun",
+     "hour": 11,
+     "hours": 1.4
+    },
+    {
+     "year": 2022,
+     "weekday": "Sun",
+     "hour": 12,
+     "hours": 3.1
+    },
+    {
+     "year": 2022,
+     "weekday": "Sun",
+     "hour": 13,
+     "hours": 2.4
+    },
+    {
+     "year": 2022,
+     "weekday": "Sun",
+     "hour": 14,
+     "hours": 2.5
+    },
+    {
+     "year": 2022,
+     "weekday": "Sun",
+     "hour": 15,
+     "hours": 1.6
+    },
+    {
+     "year": 2022,
+     "weekday": "Sun",
+     "hour": 16,
+     "hours": 2.2
+    },
+    {
+     "year": 2022,
+     "weekday": "Sun",
+     "hour": 17,
+     "hours": 0.1
+    },
+    {
+     "year": 2022,
+     "weekday": "Sun",
+     "hour": 18,
+     "hours": 3.5
+    },
+    {
+     "year": 2022,
+     "weekday": "Sun",
+     "hour": 19,
+     "hours": 3.2
+    },
+    {
+     "year": 2022,
+     "weekday": "Sun",
+     "hour": 20,
+     "hours": 1.9
+    },
+    {
+     "year": 2022,
+     "weekday": "Sun",
+     "hour": 21,
+     "hours": 1.7
+    },
+    {
+     "year": 2022,
+     "weekday": "Sun",
+     "hour": 22,
+     "hours": 3.1
+    },
+    {
+     "year": 2022,
+     "weekday": "Sun",
+     "hour": 23,
+     "hours": 2.7
+    },
+    {
+     "year": 2023,
+     "weekday": "Mon",
+     "hour": 0,
+     "hours": 0.5
+    },
+    {
+     "year": 2023,
+     "weekday": "Mon",
+     "hour": 1,
+     "hours": 1.0
+    },
+    {
+     "year": 2023,
+     "weekday": "Mon",
+     "hour": 6,
+     "hours": 0.1
+    },
+    {
+     "year": 2023,
+     "weekday": "Mon",
+     "hour": 7,
+     "hours": 1.9
+    },
+    {
+     "year": 2023,
+     "weekday": "Mon",
+     "hour": 8,
+     "hours": 2.7
+    },
+    {
+     "year": 2023,
+     "weekday": "Mon",
+     "hour": 9,
+     "hours": 2.6
+    },
+    {
+     "year": 2023,
+     "weekday": "Mon",
+     "hour": 10,
+     "hours": 2.1
+    },
+    {
+     "year": 2023,
+     "weekday": "Mon",
+     "hour": 11,
+     "hours": 1.4
+    },
+    {
+     "year": 2023,
+     "weekday": "Mon",
+     "hour": 12,
+     "hours": 2.1
+    },
+    {
+     "year": 2023,
+     "weekday": "Mon",
+     "hour": 13,
+     "hours": 1.1
+    },
+    {
+     "year": 2023,
+     "weekday": "Mon",
+     "hour": 14,
+     "hours": 0.9
+    },
+    {
+     "year": 2023,
+     "weekday": "Mon",
+     "hour": 15,
+     "hours": 1.2
+    },
+    {
+     "year": 2023,
+     "weekday": "Mon",
+     "hour": 16,
+     "hours": 1.2
+    },
+    {
+     "year": 2023,
+     "weekday": "Mon",
+     "hour": 17,
+     "hours": 0.2
+    },
+    {
+     "year": 2023,
+     "weekday": "Mon",
+     "hour": 18,
+     "hours": 0.2
+    },
+    {
+     "year": 2023,
+     "weekday": "Mon",
+     "hour": 19,
+     "hours": 2.0
+    },
+    {
+     "year": 2023,
+     "weekday": "Mon",
+     "hour": 20,
+     "hours": 2.7
+    },
+    {
+     "year": 2023,
+     "weekday": "Mon",
+     "hour": 21,
+     "hours": 1.8
+    },
+    {
+     "year": 2023,
+     "weekday": "Mon",
+     "hour": 22,
+     "hours": 0.4
+    },
+    {
+     "year": 2023,
+     "weekday": "Mon",
+     "hour": 23,
+     "hours": 0.4
+    },
+    {
+     "year": 2023,
+     "weekday": "Tue",
+     "hour": 2,
+     "hours": 0.3
+    },
+    {
+     "year": 2023,
+     "weekday": "Tue",
+     "hour": 3,
+     "hours": 0.8
+    },
+    {
+     "year": 2023,
+     "weekday": "Tue",
+     "hour": 6,
+     "hours": 0.4
+    },
+    {
+     "year": 2023,
+     "weekday": "Tue",
+     "hour": 7,
+     "hours": 1.1
+    },
+    {
+     "year": 2023,
+     "weekday": "Tue",
+     "hour": 8,
+     "hours": 2.0
+    },
+    {
+     "year": 2023,
+     "weekday": "Tue",
+     "hour": 9,
+     "hours": 0.8
+    },
+    {
+     "year": 2023,
+     "weekday": "Tue",
+     "hour": 10,
+     "hours": 2.3
+    },
+    {
+     "year": 2023,
+     "weekday": "Tue",
+     "hour": 11,
+     "hours": 1.3
+    },
+    {
+     "year": 2023,
+     "weekday": "Tue",
+     "hour": 12,
+     "hours": 1.4
+    },
+    {
+     "year": 2023,
+     "weekday": "Tue",
+     "hour": 13,
+     "hours": 2.5
+    },
+    {
+     "year": 2023,
+     "weekday": "Tue",
+     "hour": 14,
+     "hours": 1.7
+    },
+    {
+     "year": 2023,
+     "weekday": "Tue",
+     "hour": 15,
+     "hours": 2.2
+    },
+    {
+     "year": 2023,
+     "weekday": "Tue",
+     "hour": 16,
+     "hours": 2.2
+    },
+    {
+     "year": 2023,
+     "weekday": "Tue",
+     "hour": 17,
+     "hours": 1.7
+    },
+    {
+     "year": 2023,
+     "weekday": "Tue",
+     "hour": 18,
+     "hours": 4.9
+    },
+    {
+     "year": 2023,
+     "weekday": "Tue",
+     "hour": 19,
+     "hours": 2.8
+    },
+    {
+     "year": 2023,
+     "weekday": "Tue",
+     "hour": 20,
+     "hours": 2.6
+    },
+    {
+     "year": 2023,
+     "weekday": "Tue",
+     "hour": 21,
+     "hours": 2.3
+    },
+    {
+     "year": 2023,
+     "weekday": "Tue",
+     "hour": 22,
+     "hours": 3.1
+    },
+    {
+     "year": 2023,
+     "weekday": "Tue",
+     "hour": 23,
+     "hours": 0.6
+    },
+    {
+     "year": 2023,
+     "weekday": "Wed",
+     "hour": 0,
+     "hours": 0.3
+    },
+    {
+     "year": 2023,
+     "weekday": "Wed",
+     "hour": 1,
+     "hours": 0.6
+    },
+    {
+     "year": 2023,
+     "weekday": "Wed",
+     "hour": 2,
+     "hours": 0.4
+    },
+    {
+     "year": 2023,
+     "weekday": "Wed",
+     "hour": 6,
+     "hours": 1.2
+    },
+    {
+     "year": 2023,
+     "weekday": "Wed",
+     "hour": 7,
+     "hours": 1.0
+    },
+    {
+     "year": 2023,
+     "weekday": "Wed",
+     "hour": 8,
+     "hours": 2.4
+    },
+    {
+     "year": 2023,
+     "weekday": "Wed",
+     "hour": 9,
+     "hours": 0.6
+    },
+    {
+     "year": 2023,
+     "weekday": "Wed",
+     "hour": 10,
+     "hours": 0.9
+    },
+    {
+     "year": 2023,
+     "weekday": "Wed",
+     "hour": 11,
+     "hours": 0.7
+    },
+    {
+     "year": 2023,
+     "weekday": "Wed",
+     "hour": 12,
+     "hours": 1.1
+    },
+    {
+     "year": 2023,
+     "weekday": "Wed",
+     "hour": 13,
+     "hours": 0.9
+    },
+    {
+     "year": 2023,
+     "weekday": "Wed",
+     "hour": 14,
+     "hours": 1.5
+    },
+    {
+     "year": 2023,
+     "weekday": "Wed",
+     "hour": 15,
+     "hours": 1.7
+    },
+    {
+     "year": 2023,
+     "weekday": "Wed",
+     "hour": 16,
+     "hours": 0.8
+    },
+    {
+     "year": 2023,
+     "weekday": "Wed",
+     "hour": 17,
+     "hours": 2.0
+    },
+    {
+     "year": 2023,
+     "weekday": "Wed",
+     "hour": 18,
+     "hours": 1.1
+    },
+    {
+     "year": 2023,
+     "weekday": "Wed",
+     "hour": 19,
+     "hours": 2.4
+    },
+    {
+     "year": 2023,
+     "weekday": "Wed",
+     "hour": 20,
+     "hours": 3.2
+    },
+    {
+     "year": 2023,
+     "weekday": "Wed",
+     "hour": 21,
+     "hours": 3.3
+    },
+    {
+     "year": 2023,
+     "weekday": "Wed",
+     "hour": 22,
+     "hours": 2.0
+    },
+    {
+     "year": 2023,
+     "weekday": "Wed",
+     "hour": 23,
+     "hours": 0.4
+    },
+    {
+     "year": 2023,
+     "weekday": "Thu",
+     "hour": 0,
+     "hours": 0.1
+    },
+    {
+     "year": 2023,
+     "weekday": "Thu",
+     "hour": 1,
+     "hours": 0.4
+    },
+    {
+     "year": 2023,
+     "weekday": "Thu",
+     "hour": 2,
+     "hours": 0.9
+    },
+    {
+     "year": 2023,
+     "weekday": "Thu",
+     "hour": 5,
+     "hours": 0.7
+    },
+    {
+     "year": 2023,
+     "weekday": "Thu",
+     "hour": 6,
+     "hours": 0.3
+    },
+    {
+     "year": 2023,
+     "weekday": "Thu",
+     "hour": 7,
+     "hours": 1.7
+    },
+    {
+     "year": 2023,
+     "weekday": "Thu",
+     "hour": 8,
+     "hours": 1.8
+    },
+    {
+     "year": 2023,
+     "weekday": "Thu",
+     "hour": 9,
+     "hours": 2.4
+    },
+    {
+     "year": 2023,
+     "weekday": "Thu",
+     "hour": 10,
+     "hours": 0.8
+    },
+    {
+     "year": 2023,
+     "weekday": "Thu",
+     "hour": 11,
+     "hours": 0.9
+    },
+    {
+     "year": 2023,
+     "weekday": "Thu",
+     "hour": 12,
+     "hours": 0.5
+    },
+    {
+     "year": 2023,
+     "weekday": "Thu",
+     "hour": 13,
+     "hours": 4.2
+    },
+    {
+     "year": 2023,
+     "weekday": "Thu",
+     "hour": 14,
+     "hours": 2.2
+    },
+    {
+     "year": 2023,
+     "weekday": "Thu",
+     "hour": 15,
+     "hours": 1.5
+    },
+    {
+     "year": 2023,
+     "weekday": "Thu",
+     "hour": 16,
+     "hours": 0.6
+    },
+    {
+     "year": 2023,
+     "weekday": "Thu",
+     "hour": 17,
+     "hours": 1.5
+    },
+    {
+     "year": 2023,
+     "weekday": "Thu",
+     "hour": 18,
+     "hours": 3.8
+    },
+    {
+     "year": 2023,
+     "weekday": "Thu",
+     "hour": 19,
+     "hours": 4.4
+    },
+    {
+     "year": 2023,
+     "weekday": "Thu",
+     "hour": 20,
+     "hours": 3.7
+    },
+    {
+     "year": 2023,
+     "weekday": "Thu",
+     "hour": 21,
+     "hours": 2.4
+    },
+    {
+     "year": 2023,
+     "weekday": "Thu",
+     "hour": 22,
+     "hours": 1.6
+    },
+    {
+     "year": 2023,
+     "weekday": "Fri",
+     "hour": 0,
+     "hours": 1.2
+    },
+    {
+     "year": 2023,
+     "weekday": "Fri",
+     "hour": 6,
+     "hours": 0.2
+    },
+    {
+     "year": 2023,
+     "weekday": "Fri",
+     "hour": 7,
+     "hours": 2.7
+    },
+    {
+     "year": 2023,
+     "weekday": "Fri",
+     "hour": 8,
+     "hours": 2.7
+    },
+    {
+     "year": 2023,
+     "weekday": "Fri",
+     "hour": 9,
+     "hours": 1.6
+    },
+    {
+     "year": 2023,
+     "weekday": "Fri",
+     "hour": 10,
+     "hours": 3.4
+    },
+    {
+     "year": 2023,
+     "weekday": "Fri",
+     "hour": 11,
+     "hours": 2.6
+    },
+    {
+     "year": 2023,
+     "weekday": "Fri",
+     "hour": 12,
+     "hours": 1.0
+    },
+    {
+     "year": 2023,
+     "weekday": "Fri",
+     "hour": 13,
+     "hours": 1.3
+    },
+    {
+     "year": 2023,
+     "weekday": "Fri",
+     "hour": 14,
+     "hours": 0.9
+    },
+    {
+     "year": 2023,
+     "weekday": "Fri",
+     "hour": 15,
+     "hours": 0.9
+    },
+    {
+     "year": 2023,
+     "weekday": "Fri",
+     "hour": 16,
+     "hours": 1.9
+    },
+    {
+     "year": 2023,
+     "weekday": "Fri",
+     "hour": 17,
+     "hours": 2.5
+    },
+    {
+     "year": 2023,
+     "weekday": "Fri",
+     "hour": 18,
+     "hours": 2.9
+    },
+    {
+     "year": 2023,
+     "weekday": "Fri",
+     "hour": 19,
+     "hours": 3.9
+    },
+    {
+     "year": 2023,
+     "weekday": "Fri",
+     "hour": 20,
+     "hours": 3.2
+    },
+    {
+     "year": 2023,
+     "weekday": "Fri",
+     "hour": 21,
+     "hours": 1.1
+    },
+    {
+     "year": 2023,
+     "weekday": "Fri",
+     "hour": 22,
+     "hours": 0.9
+    },
+    {
+     "year": 2023,
+     "weekday": "Fri",
+     "hour": 23,
+     "hours": 0.7
+    },
+    {
+     "year": 2023,
+     "weekday": "Sat",
+     "hour": 0,
+     "hours": 0.4
+    },
+    {
+     "year": 2023,
+     "weekday": "Sat",
+     "hour": 1,
+     "hours": 0.6
+    },
+    {
+     "year": 2023,
+     "weekday": "Sat",
+     "hour": 6,
+     "hours": 0.9
+    },
+    {
+     "year": 2023,
+     "weekday": "Sat",
+     "hour": 7,
+     "hours": 1.6
+    },
+    {
+     "year": 2023,
+     "weekday": "Sat",
+     "hour": 8,
+     "hours": 2.2
+    },
+    {
+     "year": 2023,
+     "weekday": "Sat",
+     "hour": 9,
+     "hours": 2.5
+    },
+    {
+     "year": 2023,
+     "weekday": "Sat",
+     "hour": 10,
+     "hours": 1.6
+    },
+    {
+     "year": 2023,
+     "weekday": "Sat",
+     "hour": 11,
+     "hours": 1.5
+    },
+    {
+     "year": 2023,
+     "weekday": "Sat",
+     "hour": 12,
+     "hours": 2.5
+    },
+    {
+     "year": 2023,
+     "weekday": "Sat",
+     "hour": 13,
+     "hours": 0.7
+    },
+    {
+     "year": 2023,
+     "weekday": "Sat",
+     "hour": 14,
+     "hours": 2.5
+    },
+    {
+     "year": 2023,
+     "weekday": "Sat",
+     "hour": 15,
+     "hours": 1.9
+    },
+    {
+     "year": 2023,
+     "weekday": "Sat",
+     "hour": 16,
+     "hours": 2.0
+    },
+    {
+     "year": 2023,
+     "weekday": "Sat",
+     "hour": 17,
+     "hours": 4.7
+    },
+    {
+     "year": 2023,
+     "weekday": "Sat",
+     "hour": 18,
+     "hours": 4.4
+    },
+    {
+     "year": 2023,
+     "weekday": "Sat",
+     "hour": 19,
+     "hours": 2.1
+    },
+    {
+     "year": 2023,
+     "weekday": "Sat",
+     "hour": 20,
+     "hours": 4.0
+    },
+    {
+     "year": 2023,
+     "weekday": "Sat",
+     "hour": 21,
+     "hours": 2.1
+    },
+    {
+     "year": 2023,
+     "weekday": "Sat",
+     "hour": 22,
+     "hours": 2.3
+    },
+    {
+     "year": 2023,
+     "weekday": "Sat",
+     "hour": 23,
+     "hours": 2.0
+    },
+    {
+     "year": 2023,
+     "weekday": "Sun",
+     "hour": 0,
+     "hours": 0.3
+    },
+    {
+     "year": 2023,
+     "weekday": "Sun",
+     "hour": 1,
+     "hours": 0.2
+    },
+    {
+     "year": 2023,
+     "weekday": "Sun",
+     "hour": 2,
+     "hours": 0.6
+    },
+    {
+     "year": 2023,
+     "weekday": "Sun",
+     "hour": 5,
+     "hours": 0.2
+    },
+    {
+     "year": 2023,
+     "weekday": "Sun",
+     "hour": 6,
+     "hours": 0.7
+    },
+    {
+     "year": 2023,
+     "weekday": "Sun",
+     "hour": 7,
+     "hours": 0.5
+    },
+    {
+     "year": 2023,
+     "weekday": "Sun",
+     "hour": 8,
+     "hours": 3.1
+    },
+    {
+     "year": 2023,
+     "weekday": "Sun",
+     "hour": 9,
+     "hours": 3.3
+    },
+    {
+     "year": 2023,
+     "weekday": "Sun",
+     "hour": 10,
+     "hours": 0.9
+    },
+    {
+     "year": 2023,
+     "weekday": "Sun",
+     "hour": 11,
+     "hours": 1.7
+    },
+    {
+     "year": 2023,
+     "weekday": "Sun",
+     "hour": 12,
+     "hours": 3.4
+    },
+    {
+     "year": 2023,
+     "weekday": "Sun",
+     "hour": 13,
+     "hours": 0.5
+    },
+    {
+     "year": 2023,
+     "weekday": "Sun",
+     "hour": 14,
+     "hours": 0.4
+    },
+    {
+     "year": 2023,
+     "weekday": "Sun",
+     "hour": 15,
+     "hours": 1.3
+    },
+    {
+     "year": 2023,
+     "weekday": "Sun",
+     "hour": 16,
+     "hours": 1.4
+    },
+    {
+     "year": 2023,
+     "weekday": "Sun",
+     "hour": 17,
+     "hours": 1.5
+    },
+    {
+     "year": 2023,
+     "weekday": "Sun",
+     "hour": 18,
+     "hours": 1.3
+    },
+    {
+     "year": 2023,
+     "weekday": "Sun",
+     "hour": 19,
+     "hours": 1.7
+    },
+    {
+     "year": 2023,
+     "weekday": "Sun",
+     "hour": 20,
+     "hours": 3.0
+    },
+    {
+     "year": 2023,
+     "weekday": "Sun",
+     "hour": 21,
+     "hours": 0.6
+    },
+    {
+     "year": 2023,
+     "weekday": "Sun",
+     "hour": 22,
+     "hours": 0.7
+    },
+    {
+     "year": 2023,
+     "weekday": "Sun",
+     "hour": 23,
+     "hours": 1.1
+    },
+    {
+     "year": 2024,
+     "weekday": "Mon",
+     "hour": 0,
+     "hours": 0.7
+    },
+    {
+     "year": 2024,
+     "weekday": "Mon",
+     "hour": 1,
+     "hours": 0.4
+    },
+    {
+     "year": 2024,
+     "weekday": "Mon",
+     "hour": 2,
+     "hours": 0.2
+    },
+    {
+     "year": 2024,
+     "weekday": "Mon",
+     "hour": 3,
+     "hours": 0.2
+    },
+    {
+     "year": 2024,
+     "weekday": "Mon",
+     "hour": 5,
+     "hours": 0.3
+    },
+    {
+     "year": 2024,
+     "weekday": "Mon",
+     "hour": 6,
+     "hours": 0.2
+    },
+    {
+     "year": 2024,
+     "weekday": "Mon",
+     "hour": 7,
+     "hours": 2.8
+    },
+    {
+     "year": 2024,
+     "weekday": "Mon",
+     "hour": 8,
+     "hours": 4.2
+    },
+    {
+     "year": 2024,
+     "weekday": "Mon",
+     "hour": 9,
+     "hours": 1.8
+    },
+    {
+     "year": 2024,
+     "weekday": "Mon",
+     "hour": 10,
+     "hours": 1.4
+    },
+    {
+     "year": 2024,
+     "weekday": "Mon",
+     "hour": 11,
+     "hours": 0.5
+    },
+    {
+     "year": 2024,
+     "weekday": "Mon",
+     "hour": 12,
+     "hours": 3.3
+    },
+    {
+     "year": 2024,
+     "weekday": "Mon",
+     "hour": 13,
+     "hours": 1.8
+    },
+    {
+     "year": 2024,
+     "weekday": "Mon",
+     "hour": 14,
+     "hours": 1.2
+    },
+    {
+     "year": 2024,
+     "weekday": "Mon",
+     "hour": 15,
+     "hours": 1.6
+    },
+    {
+     "year": 2024,
+     "weekday": "Mon",
+     "hour": 16,
+     "hours": 2.8
+    },
+    {
+     "year": 2024,
+     "weekday": "Mon",
+     "hour": 17,
+     "hours": 1.8
+    },
+    {
+     "year": 2024,
+     "weekday": "Mon",
+     "hour": 18,
+     "hours": 1.8
+    },
+    {
+     "year": 2024,
+     "weekday": "Mon",
+     "hour": 19,
+     "hours": 1.9
+    },
+    {
+     "year": 2024,
+     "weekday": "Mon",
+     "hour": 20,
+     "hours": 0.7
+    },
+    {
+     "year": 2024,
+     "weekday": "Mon",
+     "hour": 21,
+     "hours": 2.6
+    },
+    {
+     "year": 2024,
+     "weekday": "Mon",
+     "hour": 22,
+     "hours": 2.2
+    },
+    {
+     "year": 2024,
+     "weekday": "Mon",
+     "hour": 23,
+     "hours": 0.3
+    },
+    {
+     "year": 2024,
+     "weekday": "Tue",
+     "hour": 0,
+     "hours": 1.2
+    },
+    {
+     "year": 2024,
+     "weekday": "Tue",
+     "hour": 1,
+     "hours": 0.4
+    },
+    {
+     "year": 2024,
+     "weekday": "Tue",
+     "hour": 2,
+     "hours": 0.9
+    },
+    {
+     "year": 2024,
+     "weekday": "Tue",
+     "hour": 6,
+     "hours": 0.9
+    },
+    {
+     "year": 2024,
+     "weekday": "Tue",
+     "hour": 7,
+     "hours": 1.5
+    },
+    {
+     "year": 2024,
+     "weekday": "Tue",
+     "hour": 8,
+     "hours": 1.6
+    },
+    {
+     "year": 2024,
+     "weekday": "Tue",
+     "hour": 9,
+     "hours": 1.3
+    },
+    {
+     "year": 2024,
+     "weekday": "Tue",
+     "hour": 10,
+     "hours": 1.7
+    },
+    {
+     "year": 2024,
+     "weekday": "Tue",
+     "hour": 11,
+     "hours": 2.1
+    },
+    {
+     "year": 2024,
+     "weekday": "Tue",
+     "hour": 12,
+     "hours": 1.7
+    },
+    {
+     "year": 2024,
+     "weekday": "Tue",
+     "hour": 13,
+     "hours": 3.7
+    },
+    {
+     "year": 2024,
+     "weekday": "Tue",
+     "hour": 14,
+     "hours": 2.4
+    },
+    {
+     "year": 2024,
+     "weekday": "Tue",
+     "hour": 15,
+     "hours": 0.9
+    },
+    {
+     "year": 2024,
+     "weekday": "Tue",
+     "hour": 16,
+     "hours": 1.4
+    },
+    {
+     "year": 2024,
+     "weekday": "Tue",
+     "hour": 17,
+     "hours": 1.9
+    },
+    {
+     "year": 2024,
+     "weekday": "Tue",
+     "hour": 18,
+     "hours": 1.4
+    },
+    {
+     "year": 2024,
+     "weekday": "Tue",
+     "hour": 19,
+     "hours": 0.8
+    },
+    {
+     "year": 2024,
+     "weekday": "Tue",
+     "hour": 20,
+     "hours": 2.1
+    },
+    {
+     "year": 2024,
+     "weekday": "Tue",
+     "hour": 21,
+     "hours": 1.5
+    },
+    {
+     "year": 2024,
+     "weekday": "Tue",
+     "hour": 22,
+     "hours": 2.8
+    },
+    {
+     "year": 2024,
+     "weekday": "Tue",
+     "hour": 23,
+     "hours": 2.6
+    },
+    {
+     "year": 2024,
+     "weekday": "Wed",
+     "hour": 0,
+     "hours": 1.6
+    },
+    {
+     "year": 2024,
+     "weekday": "Wed",
+     "hour": 1,
+     "hours": 1.2
+    },
+    {
+     "year": 2024,
+     "weekday": "Wed",
+     "hour": 5,
+     "hours": 0.2
+    },
+    {
+     "year": 2024,
+     "weekday": "Wed",
+     "hour": 6,
+     "hours": 1.3
+    },
+    {
+     "year": 2024,
+     "weekday": "Wed",
+     "hour": 7,
+     "hours": 1.7
+    },
+    {
+     "year": 2024,
+     "weekday": "Wed",
+     "hour": 8,
+     "hours": 2.2
+    },
+    {
+     "year": 2024,
+     "weekday": "Wed",
+     "hour": 9,
+     "hours": 2.4
+    },
+    {
+     "year": 2024,
+     "weekday": "Wed",
+     "hour": 10,
+     "hours": 2.5
+    },
+    {
+     "year": 2024,
+     "weekday": "Wed",
+     "hour": 11,
+     "hours": 3.9
+    },
+    {
+     "year": 2024,
+     "weekday": "Wed",
+     "hour": 12,
+     "hours": 1.3
+    },
+    {
+     "year": 2024,
+     "weekday": "Wed",
+     "hour": 13,
+     "hours": 1.0
+    },
+    {
+     "year": 2024,
+     "weekday": "Wed",
+     "hour": 14,
+     "hours": 0.4
+    },
+    {
+     "year": 2024,
+     "weekday": "Wed",
+     "hour": 15,
+     "hours": 2.3
+    },
+    {
+     "year": 2024,
+     "weekday": "Wed",
+     "hour": 16,
+     "hours": 1.4
+    },
+    {
+     "year": 2024,
+     "weekday": "Wed",
+     "hour": 17,
+     "hours": 1.1
+    },
+    {
+     "year": 2024,
+     "weekday": "Wed",
+     "hour": 18,
+     "hours": 1.7
+    },
+    {
+     "year": 2024,
+     "weekday": "Wed",
+     "hour": 19,
+     "hours": 3.5
+    },
+    {
+     "year": 2024,
+     "weekday": "Wed",
+     "hour": 20,
+     "hours": 3.5
+    },
+    {
+     "year": 2024,
+     "weekday": "Wed",
+     "hour": 21,
+     "hours": 1.0
+    },
+    {
+     "year": 2024,
+     "weekday": "Wed",
+     "hour": 22,
+     "hours": 3.1
+    },
+    {
+     "year": 2024,
+     "weekday": "Wed",
+     "hour": 23,
+     "hours": 0.7
+    },
+    {
+     "year": 2024,
+     "weekday": "Thu",
+     "hour": 0,
+     "hours": 1.1
+    },
+    {
+     "year": 2024,
+     "weekday": "Thu",
+     "hour": 1,
+     "hours": 0.1
+    },
+    {
+     "year": 2024,
+     "weekday": "Thu",
+     "hour": 2,
+     "hours": 0.3
+    },
+    {
+     "year": 2024,
+     "weekday": "Thu",
+     "hour": 3,
+     "hours": 0.9
+    },
+    {
+     "year": 2024,
+     "weekday": "Thu",
+     "hour": 5,
+     "hours": 0.7
+    },
+    {
+     "year": 2024,
+     "weekday": "Thu",
+     "hour": 6,
+     "hours": 1.5
+    },
+    {
+     "year": 2024,
+     "weekday": "Thu",
+     "hour": 7,
+     "hours": 1.8
+    },
+    {
+     "year": 2024,
+     "weekday": "Thu",
+     "hour": 8,
+     "hours": 2.1
+    },
+    {
+     "year": 2024,
+     "weekday": "Thu",
+     "hour": 9,
+     "hours": 1.3
+    },
+    {
+     "year": 2024,
+     "weekday": "Thu",
+     "hour": 10,
+     "hours": 1.7
+    },
+    {
+     "year": 2024,
+     "weekday": "Thu",
+     "hour": 11,
+     "hours": 2.4
+    },
+    {
+     "year": 2024,
+     "weekday": "Thu",
+     "hour": 12,
+     "hours": 0.9
+    },
+    {
+     "year": 2024,
+     "weekday": "Thu",
+     "hour": 13,
+     "hours": 0.1
+    },
+    {
+     "year": 2024,
+     "weekday": "Thu",
+     "hour": 14,
+     "hours": 1.8
+    },
+    {
+     "year": 2024,
+     "weekday": "Thu",
+     "hour": 15,
+     "hours": 1.3
+    },
+    {
+     "year": 2024,
+     "weekday": "Thu",
+     "hour": 16,
+     "hours": 1.4
+    },
+    {
+     "year": 2024,
+     "weekday": "Thu",
+     "hour": 17,
+     "hours": 1.4
+    },
+    {
+     "year": 2024,
+     "weekday": "Thu",
+     "hour": 18,
+     "hours": 2.5
+    },
+    {
+     "year": 2024,
+     "weekday": "Thu",
+     "hour": 19,
+     "hours": 3.2
+    },
+    {
+     "year": 2024,
+     "weekday": "Thu",
+     "hour": 20,
+     "hours": 3.0
+    },
+    {
+     "year": 2024,
+     "weekday": "Thu",
+     "hour": 21,
+     "hours": 1.4
+    },
+    {
+     "year": 2024,
+     "weekday": "Thu",
+     "hour": 22,
+     "hours": 2.9
+    },
+    {
+     "year": 2024,
+     "weekday": "Thu",
+     "hour": 23,
+     "hours": 0.5
+    },
+    {
+     "year": 2024,
+     "weekday": "Fri",
+     "hour": 0,
+     "hours": 0.2
+    },
+    {
+     "year": 2024,
+     "weekday": "Fri",
+     "hour": 1,
+     "hours": 1.4
+    },
+    {
+     "year": 2024,
+     "weekday": "Fri",
+     "hour": 2,
+     "hours": 0.1
+    },
+    {
+     "year": 2024,
+     "weekday": "Fri",
+     "hour": 3,
+     "hours": 0.7
+    },
+    {
+     "year": 2024,
+     "weekday": "Fri",
+     "hour": 5,
+     "hours": 0.8
+    },
+    {
+     "year": 2024,
+     "weekday": "Fri",
+     "hour": 6,
+     "hours": 0.3
+    },
+    {
+     "year": 2024,
+     "weekday": "Fri",
+     "hour": 7,
+     "hours": 0.3
+    },
+    {
+     "year": 2024,
+     "weekday": "Fri",
+     "hour": 8,
+     "hours": 1.4
+    },
+    {
+     "year": 2024,
+     "weekday": "Fri",
+     "hour": 9,
+     "hours": 2.5
+    },
+    {
+     "year": 2024,
+     "weekday": "Fri",
+     "hour": 10,
+     "hours": 1.1
+    },
+    {
+     "year": 2024,
+     "weekday": "Fri",
+     "hour": 11,
+     "hours": 1.7
+    },
+    {
+     "year": 2024,
+     "weekday": "Fri",
+     "hour": 12,
+     "hours": 1.9
+    },
+    {
+     "year": 2024,
+     "weekday": "Fri",
+     "hour": 13,
+     "hours": 2.6
+    },
+    {
+     "year": 2024,
+     "weekday": "Fri",
+     "hour": 14,
+     "hours": 0.7
+    },
+    {
+     "year": 2024,
+     "weekday": "Fri",
+     "hour": 15,
+     "hours": 1.9
+    },
+    {
+     "year": 2024,
+     "weekday": "Fri",
+     "hour": 16,
+     "hours": 1.3
+    },
+    {
+     "year": 2024,
+     "weekday": "Fri",
+     "hour": 17,
+     "hours": 2.8
+    },
+    {
+     "year": 2024,
+     "weekday": "Fri",
+     "hour": 18,
+     "hours": 3.4
+    },
+    {
+     "year": 2024,
+     "weekday": "Fri",
+     "hour": 19,
+     "hours": 1.2
+    },
+    {
+     "year": 2024,
+     "weekday": "Fri",
+     "hour": 20,
+     "hours": 1.0
+    },
+    {
+     "year": 2024,
+     "weekday": "Fri",
+     "hour": 21,
+     "hours": 0.0
+    },
+    {
+     "year": 2024,
+     "weekday": "Fri",
+     "hour": 22,
+     "hours": 1.5
+    },
+    {
+     "year": 2024,
+     "weekday": "Fri",
+     "hour": 23,
+     "hours": 1.9
+    },
+    {
+     "year": 2024,
+     "weekday": "Sat",
+     "hour": 0,
+     "hours": 1.5
+    },
+    {
+     "year": 2024,
+     "weekday": "Sat",
+     "hour": 5,
+     "hours": 1.1
+    },
+    {
+     "year": 2024,
+     "weekday": "Sat",
+     "hour": 6,
+     "hours": 0.4
+    },
+    {
+     "year": 2024,
+     "weekday": "Sat",
+     "hour": 7,
+     "hours": 2.1
+    },
+    {
+     "year": 2024,
+     "weekday": "Sat",
+     "hour": 8,
+     "hours": 1.8
+    },
+    {
+     "year": 2024,
+     "weekday": "Sat",
+     "hour": 9,
+     "hours": 1.6
+    },
+    {
+     "year": 2024,
+     "weekday": "Sat",
+     "hour": 10,
+     "hours": 1.6
+    },
+    {
+     "year": 2024,
+     "weekday": "Sat",
+     "hour": 11,
+     "hours": 1.3
+    },
+    {
+     "year": 2024,
+     "weekday": "Sat",
+     "hour": 12,
+     "hours": 1.7
+    },
+    {
+     "year": 2024,
+     "weekday": "Sat",
+     "hour": 13,
+     "hours": 1.1
+    },
+    {
+     "year": 2024,
+     "weekday": "Sat",
+     "hour": 14,
+     "hours": 0.6
+    },
+    {
+     "year": 2024,
+     "weekday": "Sat",
+     "hour": 15,
+     "hours": 1.1
+    },
+    {
+     "year": 2024,
+     "weekday": "Sat",
+     "hour": 16,
+     "hours": 4.3
+    },
+    {
+     "year": 2024,
+     "weekday": "Sat",
+     "hour": 17,
+     "hours": 1.6
+    },
+    {
+     "year": 2024,
+     "weekday": "Sat",
+     "hour": 18,
+     "hours": 2.2
+    },
+    {
+     "year": 2024,
+     "weekday": "Sat",
+     "hour": 19,
+     "hours": 1.1
+    },
+    {
+     "year": 2024,
+     "weekday": "Sat",
+     "hour": 20,
+     "hours": 1.1
+    },
+    {
+     "year": 2024,
+     "weekday": "Sat",
+     "hour": 21,
+     "hours": 1.9
+    },
+    {
+     "year": 2024,
+     "weekday": "Sat",
+     "hour": 22,
+     "hours": 1.2
+    },
+    {
+     "year": 2024,
+     "weekday": "Sat",
+     "hour": 23,
+     "hours": 0.7
+    },
+    {
+     "year": 2024,
+     "weekday": "Sun",
+     "hour": 0,
+     "hours": 0.1
+    },
+    {
+     "year": 2024,
+     "weekday": "Sun",
+     "hour": 2,
+     "hours": 0.3
+    },
+    {
+     "year": 2024,
+     "weekday": "Sun",
+     "hour": 6,
+     "hours": 0.3
+    },
+    {
+     "year": 2024,
+     "weekday": "Sun",
+     "hour": 7,
+     "hours": 2.2
+    },
+    {
+     "year": 2024,
+     "weekday": "Sun",
+     "hour": 8,
+     "hours": 2.6
+    },
+    {
+     "year": 2024,
+     "weekday": "Sun",
+     "hour": 9,
+     "hours": 2.5
+    },
+    {
+     "year": 2024,
+     "weekday": "Sun",
+     "hour": 10,
+     "hours": 2.9
+    },
+    {
+     "year": 2024,
+     "weekday": "Sun",
+     "hour": 11,
+     "hours": 1.2
+    },
+    {
+     "year": 2024,
+     "weekday": "Sun",
+     "hour": 12,
+     "hours": 0.7
+    },
+    {
+     "year": 2024,
+     "weekday": "Sun",
+     "hour": 13,
+     "hours": 0.7
+    },
+    {
+     "year": 2024,
+     "weekday": "Sun",
+     "hour": 14,
+     "hours": 1.4
+    },
+    {
+     "year": 2024,
+     "weekday": "Sun",
+     "hour": 15,
+     "hours": 1.4
+    },
+    {
+     "year": 2024,
+     "weekday": "Sun",
+     "hour": 16,
+     "hours": 0.4
+    },
+    {
+     "year": 2024,
+     "weekday": "Sun",
+     "hour": 17,
+     "hours": 2.4
+    },
+    {
+     "year": 2024,
+     "weekday": "Sun",
+     "hour": 18,
+     "hours": 5.0
+    },
+    {
+     "year": 2024,
+     "weekday": "Sun",
+     "hour": 19,
+     "hours": 2.2
+    },
+    {
+     "year": 2024,
+     "weekday": "Sun",
+     "hour": 20,
+     "hours": 3.1
+    },
+    {
+     "year": 2024,
+     "weekday": "Sun",
+     "hour": 21,
+     "hours": 2.0
+    },
+    {
+     "year": 2024,
+     "weekday": "Sun",
+     "hour": 22,
+     "hours": 1.0
+    },
+    {
+     "year": 2024,
+     "weekday": "Sun",
+     "hour": 23,
+     "hours": 1.7
+    },
+    {
+     "year": 2025,
+     "weekday": "Mon",
+     "hour": 0,
+     "hours": 0.2
+    },
+    {
+     "year": 2025,
+     "weekday": "Mon",
+     "hour": 5,
+     "hours": 0.1
+    },
+    {
+     "year": 2025,
+     "weekday": "Mon",
+     "hour": 6,
+     "hours": 1.4
+    },
+    {
+     "year": 2025,
+     "weekday": "Mon",
+     "hour": 7,
+     "hours": 3.6
+    },
+    {
+     "year": 2025,
+     "weekday": "Mon",
+     "hour": 8,
+     "hours": 5.0
+    },
+    {
+     "year": 2025,
+     "weekday": "Mon",
+     "hour": 9,
+     "hours": 5.4
+    },
+    {
+     "year": 2025,
+     "weekday": "Mon",
+     "hour": 10,
+     "hours": 1.4
+    },
+    {
+     "year": 2025,
+     "weekday": "Mon",
+     "hour": 11,
+     "hours": 2.3
+    },
+    {
+     "year": 2025,
+     "weekday": "Mon",
+     "hour": 12,
+     "hours": 2.6
+    },
+    {
+     "year": 2025,
+     "weekday": "Mon",
+     "hour": 13,
+     "hours": 0.5
+    },
+    {
+     "year": 2025,
+     "weekday": "Mon",
+     "hour": 14,
+     "hours": 1.0
+    },
+    {
+     "year": 2025,
+     "weekday": "Mon",
+     "hour": 15,
+     "hours": 2.2
+    },
+    {
+     "year": 2025,
+     "weekday": "Mon",
+     "hour": 16,
+     "hours": 2.0
+    },
+    {
+     "year": 2025,
+     "weekday": "Mon",
+     "hour": 17,
+     "hours": 2.6
+    },
+    {
+     "year": 2025,
+     "weekday": "Mon",
+     "hour": 18,
+     "hours": 2.3
+    },
+    {
+     "year": 2025,
+     "weekday": "Mon",
+     "hour": 19,
+     "hours": 5.1
+    },
+    {
+     "year": 2025,
+     "weekday": "Mon",
+     "hour": 20,
+     "hours": 1.1
+    },
+    {
+     "year": 2025,
+     "weekday": "Mon",
+     "hour": 21,
+     "hours": 1.3
+    },
+    {
+     "year": 2025,
+     "weekday": "Mon",
+     "hour": 22,
+     "hours": 0.9
+    },
+    {
+     "year": 2025,
+     "weekday": "Mon",
+     "hour": 23,
+     "hours": 0.3
+    },
+    {
+     "year": 2025,
+     "weekday": "Tue",
+     "hour": 0,
+     "hours": 0.3
+    },
+    {
+     "year": 2025,
+     "weekday": "Tue",
+     "hour": 1,
+     "hours": 0.9
+    },
+    {
+     "year": 2025,
+     "weekday": "Tue",
+     "hour": 2,
+     "hours": 0.7
+    },
+    {
+     "year": 2025,
+     "weekday": "Tue",
+     "hour": 3,
+     "hours": 0.3
+    },
+    {
+     "year": 2025,
+     "weekday": "Tue",
+     "hour": 6,
+     "hours": 0.3
+    },
+    {
+     "year": 2025,
+     "weekday": "Tue",
+     "hour": 7,
+     "hours": 2.8
+    },
+    {
+     "year": 2025,
+     "weekday": "Tue",
+     "hour": 8,
+     "hours": 2.2
+    },
+    {
+     "year": 2025,
+     "weekday": "Tue",
+     "hour": 9,
+     "hours": 2.7
+    },
+    {
+     "year": 2025,
+     "weekday": "Tue",
+     "hour": 10,
+     "hours": 1.2
+    },
+    {
+     "year": 2025,
+     "weekday": "Tue",
+     "hour": 11,
+     "hours": 1.3
+    },
+    {
+     "year": 2025,
+     "weekday": "Tue",
+     "hour": 12,
+     "hours": 0.9
+    },
+    {
+     "year": 2025,
+     "weekday": "Tue",
+     "hour": 13,
+     "hours": 1.9
+    },
+    {
+     "year": 2025,
+     "weekday": "Tue",
+     "hour": 14,
+     "hours": 3.4
+    },
+    {
+     "year": 2025,
+     "weekday": "Tue",
+     "hour": 15,
+     "hours": 0.8
+    },
+    {
+     "year": 2025,
+     "weekday": "Tue",
+     "hour": 16,
+     "hours": 1.8
+    },
+    {
+     "year": 2025,
+     "weekday": "Tue",
+     "hour": 17,
+     "hours": 3.2
+    },
+    {
+     "year": 2025,
+     "weekday": "Tue",
+     "hour": 18,
+     "hours": 1.8
+    },
+    {
+     "year": 2025,
+     "weekday": "Tue",
+     "hour": 19,
+     "hours": 2.0
+    },
+    {
+     "year": 2025,
+     "weekday": "Tue",
+     "hour": 20,
+     "hours": 1.8
+    },
+    {
+     "year": 2025,
+     "weekday": "Tue",
+     "hour": 21,
+     "hours": 1.7
+    },
+    {
+     "year": 2025,
+     "weekday": "Tue",
+     "hour": 22,
+     "hours": 0.7
+    },
+    {
+     "year": 2025,
+     "weekday": "Tue",
+     "hour": 23,
+     "hours": 1.2
+    },
+    {
+     "year": 2025,
+     "weekday": "Wed",
+     "hour": 0,
+     "hours": 0.5
+    },
+    {
+     "year": 2025,
+     "weekday": "Wed",
+     "hour": 1,
+     "hours": 1.3
+    },
+    {
+     "year": 2025,
+     "weekday": "Wed",
+     "hour": 4,
+     "hours": 0.0
+    },
+    {
+     "year": 2025,
+     "weekday": "Wed",
+     "hour": 5,
+     "hours": 1.4
+    },
+    {
+     "year": 2025,
+     "weekday": "Wed",
+     "hour": 6,
+     "hours": 0.8
+    },
+    {
+     "year": 2025,
+     "weekday": "Wed",
+     "hour": 7,
+     "hours": 1.6
+    },
+    {
+     "year": 2025,
+     "weekday": "Wed",
+     "hour": 8,
+     "hours": 0.9
+    },
+    {
+     "year": 2025,
+     "weekday": "Wed",
+     "hour": 10,
+     "hours": 1.8
+    },
+    {
+     "year": 2025,
+     "weekday": "Wed",
+     "hour": 11,
+     "hours": 2.7
+    },
+    {
+     "year": 2025,
+     "weekday": "Wed",
+     "hour": 12,
+     "hours": 1.2
+    },
+    {
+     "year": 2025,
+     "weekday": "Wed",
+     "hour": 13,
+     "hours": 0.2
+    },
+    {
+     "year": 2025,
+     "weekday": "Wed",
+     "hour": 14,
+     "hours": 1.6
+    },
+    {
+     "year": 2025,
+     "weekday": "Wed",
+     "hour": 15,
+     "hours": 0.7
+    },
+    {
+     "year": 2025,
+     "weekday": "Wed",
+     "hour": 16,
+     "hours": 0.8
+    },
+    {
+     "year": 2025,
+     "weekday": "Wed",
+     "hour": 17,
+     "hours": 3.9
+    },
+    {
+     "year": 2025,
+     "weekday": "Wed",
+     "hour": 18,
+     "hours": 2.3
+    },
+    {
+     "year": 2025,
+     "weekday": "Wed",
+     "hour": 19,
+     "hours": 1.2
+    },
+    {
+     "year": 2025,
+     "weekday": "Wed",
+     "hour": 20,
+     "hours": 2.9
+    },
+    {
+     "year": 2025,
+     "weekday": "Wed",
+     "hour": 21,
+     "hours": 3.8
+    },
+    {
+     "year": 2025,
+     "weekday": "Wed",
+     "hour": 22,
+     "hours": 1.6
+    },
+    {
+     "year": 2025,
+     "weekday": "Wed",
+     "hour": 23,
+     "hours": 0.8
+    },
+    {
+     "year": 2025,
+     "weekday": "Thu",
+     "hour": 0,
+     "hours": 0.2
+    },
+    {
+     "year": 2025,
+     "weekday": "Thu",
+     "hour": 2,
+     "hours": 0.4
+    },
+    {
+     "year": 2025,
+     "weekday": "Thu",
+     "hour": 6,
+     "hours": 0.4
+    },
+    {
+     "year": 2025,
+     "weekday": "Thu",
+     "hour": 7,
+     "hours": 1.6
+    },
+    {
+     "year": 2025,
+     "weekday": "Thu",
+     "hour": 8,
+     "hours": 2.0
+    },
+    {
+     "year": 2025,
+     "weekday": "Thu",
+     "hour": 9,
+     "hours": 2.0
+    },
+    {
+     "year": 2025,
+     "weekday": "Thu",
+     "hour": 10,
+     "hours": 2.4
+    },
+    {
+     "year": 2025,
+     "weekday": "Thu",
+     "hour": 11,
+     "hours": 1.0
+    },
+    {
+     "year": 2025,
+     "weekday": "Thu",
+     "hour": 12,
+     "hours": 1.5
+    },
+    {
+     "year": 2025,
+     "weekday": "Thu",
+     "hour": 13,
+     "hours": 1.6
+    },
+    {
+     "year": 2025,
+     "weekday": "Thu",
+     "hour": 14,
+     "hours": 2.3
+    },
+    {
+     "year": 2025,
+     "weekday": "Thu",
+     "hour": 15,
+     "hours": 1.3
+    },
+    {
+     "year": 2025,
+     "weekday": "Thu",
+     "hour": 16,
+     "hours": 0.9
+    },
+    {
+     "year": 2025,
+     "weekday": "Thu",
+     "hour": 17,
+     "hours": 1.5
+    },
+    {
+     "year": 2025,
+     "weekday": "Thu",
+     "hour": 18,
+     "hours": 3.7
+    },
+    {
+     "year": 2025,
+     "weekday": "Thu",
+     "hour": 19,
+     "hours": 3.5
+    },
+    {
+     "year": 2025,
+     "weekday": "Thu",
+     "hour": 20,
+     "hours": 2.0
+    },
+    {
+     "year": 2025,
+     "weekday": "Thu",
+     "hour": 21,
+     "hours": 1.4
+    },
+    {
+     "year": 2025,
+     "weekday": "Thu",
+     "hour": 22,
+     "hours": 1.0
+    },
+    {
+     "year": 2025,
+     "weekday": "Thu",
+     "hour": 23,
+     "hours": 1.3
+    },
+    {
+     "year": 2025,
+     "weekday": "Fri",
+     "hour": 0,
+     "hours": 0.0
+    },
+    {
+     "year": 2025,
+     "weekday": "Fri",
+     "hour": 5,
+     "hours": 0.1
+    },
+    {
+     "year": 2025,
+     "weekday": "Fri",
+     "hour": 6,
+     "hours": 0.8
+    },
+    {
+     "year": 2025,
+     "weekday": "Fri",
+     "hour": 7,
+     "hours": 0.4
+    },
+    {
+     "year": 2025,
+     "weekday": "Fri",
+     "hour": 8,
+     "hours": 1.4
+    },
+    {
+     "year": 2025,
+     "weekday": "Fri",
+     "hour": 9,
+     "hours": 2.7
+    },
+    {
+     "year": 2025,
+     "weekday": "Fri",
+     "hour": 10,
+     "hours": 2.5
+    },
+    {
+     "year": 2025,
+     "weekday": "Fri",
+     "hour": 11,
+     "hours": 2.0
+    },
+    {
+     "year": 2025,
+     "weekday": "Fri",
+     "hour": 12,
+     "hours": 0.9
+    },
+    {
+     "year": 2025,
+     "weekday": "Fri",
+     "hour": 13,
+     "hours": 0.6
+    },
+    {
+     "year": 2025,
+     "weekday": "Fri",
+     "hour": 14,
+     "hours": 0.4
+    },
+    {
+     "year": 2025,
+     "weekday": "Fri",
+     "hour": 15,
+     "hours": 1.2
+    },
+    {
+     "year": 2025,
+     "weekday": "Fri",
+     "hour": 16,
+     "hours": 3.4
+    },
+    {
+     "year": 2025,
+     "weekday": "Fri",
+     "hour": 17,
+     "hours": 2.9
+    },
+    {
+     "year": 2025,
+     "weekday": "Fri",
+     "hour": 18,
+     "hours": 1.9
+    },
+    {
+     "year": 2025,
+     "weekday": "Fri",
+     "hour": 19,
+     "hours": 2.7
+    },
+    {
+     "year": 2025,
+     "weekday": "Fri",
+     "hour": 20,
+     "hours": 2.3
+    },
+    {
+     "year": 2025,
+     "weekday": "Fri",
+     "hour": 21,
+     "hours": 1.8
+    },
+    {
+     "year": 2025,
+     "weekday": "Fri",
+     "hour": 22,
+     "hours": 0.7
+    },
+    {
+     "year": 2025,
+     "weekday": "Fri",
+     "hour": 23,
+     "hours": 0.7
+    },
+    {
+     "year": 2025,
+     "weekday": "Sat",
+     "hour": 0,
+     "hours": 0.9
+    },
+    {
+     "year": 2025,
+     "weekday": "Sat",
+     "hour": 1,
+     "hours": 1.2
+    },
+    {
+     "year": 2025,
+     "weekday": "Sat",
+     "hour": 6,
+     "hours": 0.6
+    },
+    {
+     "year": 2025,
+     "weekday": "Sat",
+     "hour": 7,
+     "hours": 1.5
+    },
+    {
+     "year": 2025,
+     "weekday": "Sat",
+     "hour": 8,
+     "hours": 4.0
+    },
+    {
+     "year": 2025,
+     "weekday": "Sat",
+     "hour": 9,
+     "hours": 1.5
+    },
+    {
+     "year": 2025,
+     "weekday": "Sat",
+     "hour": 10,
+     "hours": 1.2
+    },
+    {
+     "year": 2025,
+     "weekday": "Sat",
+     "hour": 11,
+     "hours": 0.9
+    },
+    {
+     "year": 2025,
+     "weekday": "Sat",
+     "hour": 12,
+     "hours": 1.2
+    },
+    {
+     "year": 2025,
+     "weekday": "Sat",
+     "hour": 13,
+     "hours": 1.2
+    },
+    {
+     "year": 2025,
+     "weekday": "Sat",
+     "hour": 14,
+     "hours": 2.4
+    },
+    {
+     "year": 2025,
+     "weekday": "Sat",
+     "hour": 15,
+     "hours": 2.3
+    },
+    {
+     "year": 2025,
+     "weekday": "Sat",
+     "hour": 16,
+     "hours": 1.6
+    },
+    {
+     "year": 2025,
+     "weekday": "Sat",
+     "hour": 17,
+     "hours": 1.3
+    },
+    {
+     "year": 2025,
+     "weekday": "Sat",
+     "hour": 18,
+     "hours": 2.6
+    },
+    {
+     "year": 2025,
+     "weekday": "Sat",
+     "hour": 19,
+     "hours": 3.9
+    },
+    {
+     "year": 2025,
+     "weekday": "Sat",
+     "hour": 20,
+     "hours": 4.0
+    },
+    {
+     "year": 2025,
+     "weekday": "Sat",
+     "hour": 21,
+     "hours": 3.1
+    },
+    {
+     "year": 2025,
+     "weekday": "Sat",
+     "hour": 22,
+     "hours": 0.8
+    },
+    {
+     "year": 2025,
+     "weekday": "Sat",
+     "hour": 23,
+     "hours": 0.6
+    },
+    {
+     "year": 2025,
+     "weekday": "Sun",
+     "hour": 0,
+     "hours": 0.8
+    },
+    {
+     "year": 2025,
+     "weekday": "Sun",
+     "hour": 1,
+     "hours": 0.4
+    },
+    {
+     "year": 2025,
+     "weekday": "Sun",
+     "hour": 2,
+     "hours": 0.5
+    },
+    {
+     "year": 2025,
+     "weekday": "Sun",
+     "hour": 6,
+     "hours": 0.4
+    },
+    {
+     "year": 2025,
+     "weekday": "Sun",
+     "hour": 7,
+     "hours": 3.1
+    },
+    {
+     "year": 2025,
+     "weekday": "Sun",
+     "hour": 8,
+     "hours": 2.3
+    },
+    {
+     "year": 2025,
+     "weekday": "Sun",
+     "hour": 9,
+     "hours": 1.6
+    },
+    {
+     "year": 2025,
+     "weekday": "Sun",
+     "hour": 10,
+     "hours": 0.9
+    },
+    {
+     "year": 2025,
+     "weekday": "Sun",
+     "hour": 11,
+     "hours": 0.8
+    },
+    {
+     "year": 2025,
+     "weekday": "Sun",
+     "hour": 13,
+     "hours": 0.8
+    },
+    {
+     "year": 2025,
+     "weekday": "Sun",
+     "hour": 14,
+     "hours": 2.7
+    },
+    {
+     "year": 2025,
+     "weekday": "Sun",
+     "hour": 15,
+     "hours": 1.6
+    },
+    {
+     "year": 2025,
+     "weekday": "Sun",
+     "hour": 16,
+     "hours": 4.2
+    },
+    {
+     "year": 2025,
+     "weekday": "Sun",
+     "hour": 17,
+     "hours": 1.2
+    },
+    {
+     "year": 2025,
+     "weekday": "Sun",
+     "hour": 18,
+     "hours": 1.5
+    },
+    {
+     "year": 2025,
+     "weekday": "Sun",
+     "hour": 19,
+     "hours": 3.3
+    },
+    {
+     "year": 2025,
+     "weekday": "Sun",
+     "hour": 20,
+     "hours": 3.5
+    },
+    {
+     "year": 2025,
+     "weekday": "Sun",
+     "hour": 21,
+     "hours": 1.1
+    },
+    {
+     "year": 2025,
+     "weekday": "Sun",
+     "hour": 22,
+     "hours": 1.3
+    },
+    {
+     "year": 2025,
+     "weekday": "Sun",
+     "hour": 23,
+     "hours": 0.8
+    }
+   ]
+  },
+  {
+   "id": "top_artists",
+   "type": "bar",
+   "title": "Top artists",
+   "x": "artist",
+   "series": [
+    {
+     "key": "hours",
+     "label": "Hours"
+    }
+   ],
+   "filter_key": "year",
+   "data": [
+    {
+     "year": 2022,
+     "artist": "Artista 003",
+     "hours": 19.2,
+     "plays": 330
+    },
+    {
+     "year": 2022,
+     "artist": "Artista 006",
+     "hours": 14.4,
+     "plays": 229
+    },
+    {
+     "year": 2022,
+     "artist": "Artista 001",
+     "hours": 11.2,
+     "plays": 174
+    },
+    {
+     "year": 2022,
+     "artist": "Artista 007",
+     "hours": 9.0,
+     "plays": 143
+    },
+    {
+     "year": 2022,
+     "artist": "Artista 005",
+     "hours": 7.3,
+     "plays": 126
+    },
+    {
+     "year": 2022,
+     "artist": "Artista 008",
+     "hours": 5.9,
+     "plays": 96
+    },
+    {
+     "year": 2022,
+     "artist": "Artista 016",
+     "hours": 5.6,
+     "plays": 96
+    },
+    {
+     "year": 2022,
+     "artist": "Artista 015",
+     "hours": 5.6,
+     "plays": 101
+    },
+    {
+     "year": 2022,
+     "artist": "Artista 012",
+     "hours": 5.1,
+     "plays": 87
+    },
+    {
+     "year": 2022,
+     "artist": "Artista 014",
+     "hours": 5.0,
+     "plays": 100
+    },
+    {
+     "year": 2023,
+     "artist": "Artista 003",
+     "hours": 17.0,
+     "plays": 296
+    },
+    {
+     "year": 2023,
+     "artist": "Artista 006",
+     "hours": 12.9,
+     "plays": 218
+    },
+    {
+     "year": 2023,
+     "artist": "Artista 001",
+     "hours": 10.4,
+     "plays": 158
+    },
+    {
+     "year": 2023,
+     "artist": "Artista 007",
+     "hours": 9.6,
+     "plays": 162
+    },
+    {
+     "year": 2023,
+     "artist": "Artista 005",
+     "hours": 6.7,
+     "plays": 121
+    },
+    {
+     "year": 2023,
+     "artist": "Artista 010",
+     "hours": 6.6,
+     "plays": 111
+    },
+    {
+     "year": 2023,
+     "artist": "Artista 015",
+     "hours": 6.0,
+     "plays": 112
+    },
+    {
+     "year": 2023,
+     "artist": "Artista 004",
+     "hours": 5.7,
+     "plays": 115
+    },
+    {
+     "year": 2023,
+     "artist": "Artista 016",
+     "hours": 5.4,
+     "plays": 87
+    },
+    {
+     "year": 2023,
+     "artist": "Artista 014",
+     "hours": 5.1,
+     "plays": 102
+    },
+    {
+     "year": 2024,
+     "artist": "Artista 003",
+     "hours": 15.8,
+     "plays": 270
+    },
+    {
+     "year": 2024,
+     "artist": "Artista 006",
+     "hours": 11.3,
+     "plays": 189
+    },
+    {
+     "year": 2024,
+     "artist": "Artista 001",
+     "hours": 10.5,
+     "plays": 154
+    },
+    {
+     "year": 2024,
+     "artist": "Artista 007",
+     "hours": 8.6,
+     "plays": 143
+    },
+    {
+     "year": 2024,
+     "artist": "Artista 010",
+     "hours": 6.0,
+     "plays": 104
+    },
+    {
+     "year": 2024,
+     "artist": "Artista 005",
+     "hours": 5.8,
+     "plays": 101
+    },
+    {
+     "year": 2024,
+     "artist": "Artista 008",
+     "hours": 5.1,
+     "plays": 84
+    },
+    {
+     "year": 2024,
+     "artist": "Artista 015",
+     "hours": 5.1,
+     "plays": 88
+    },
+    {
+     "year": 2024,
+     "artist": "Artista 014",
+     "hours": 4.8,
+     "plays": 92
+    },
+    {
+     "year": 2024,
+     "artist": "Artista 016",
+     "hours": 4.7,
+     "plays": 77
+    },
+    {
+     "year": 2025,
+     "artist": "Artista 003",
+     "hours": 15.2,
+     "plays": 260
+    },
+    {
+     "year": 2025,
+     "artist": "Artista 006",
+     "hours": 11.4,
+     "plays": 187
+    },
+    {
+     "year": 2025,
+     "artist": "Artista 001",
+     "hours": 9.0,
+     "plays": 134
+    },
+    {
+     "year": 2025,
+     "artist": "Artista 007",
+     "hours": 7.7,
+     "plays": 137
+    },
+    {
+     "year": 2025,
+     "artist": "Artista 010",
+     "hours": 6.5,
+     "plays": 107
+    },
+    {
+     "year": 2025,
+     "artist": "Artista 005",
+     "hours": 5.1,
+     "plays": 90
+    },
+    {
+     "year": 2025,
+     "artist": "Artista 034",
+     "hours": 4.7,
+     "plays": 69
+    },
+    {
+     "year": 2025,
+     "artist": "Artista 016",
+     "hours": 4.6,
+     "plays": 79
+    },
+    {
+     "year": 2025,
+     "artist": "Artista 015",
+     "hours": 4.6,
+     "plays": 82
+    },
+    {
+     "year": 2025,
+     "artist": "Artista 008",
+     "hours": 4.1,
+     "plays": 68
+    }
+   ]
+  },
+  {
+   "id": "top_tracks",
+   "type": "bar",
+   "title": "Top tracks",
+   "x": "track",
+   "series": [
+    {
+     "key": "plays",
+     "label": "Plays"
+    }
+   ],
+   "filter_key": "year",
+   "data": [
+    {
+     "year": 2022,
+     "track": "Canción 001-03",
+     "artist": "Artista 001",
+     "plays": 68
+    },
+    {
+     "year": 2022,
+     "track": "Canción 003-03",
+     "artist": "Artista 003",
+     "plays": 45
+    },
+    {
+     "year": 2022,
+     "track": "Canción 003-10",
+     "artist": "Artista 003",
+     "plays": 44
+    },
+    {
+     "year": 2022,
+     "track": "Canción 003-06",
+     "artist": "Artista 003",
+     "plays": 43
+    },
+    {
+     "year": 2022,
+     "track": "Canción 001-02",
+     "artist": "Artista 001",
+     "plays": 40
+    },
+    {
+     "year": 2022,
+     "track": "Canción 006-09",
+     "artist": "Artista 006",
+     "plays": 39
+    },
+    {
+     "year": 2022,
+     "track": "Canción 003-04",
+     "artist": "Artista 003",
+     "plays": 38
+    },
+    {
+     "year": 2022,
+     "track": "Canción 001-01",
+     "artist": "Artista 001",
+     "plays": 35
+    },
+    {
+     "year": 2022,
+     "track": "Canción 003-09",
+     "artist": "Artista 003",
+     "plays": 35
+    },
+    {
+     "year": 2022,
+     "track": "Canción 005-01",
+     "artist": "Artista 005",
+     "plays": 34
+    },
+    {
+     "year": 2023,
+     "track": "Canción 001-03",
+     "artist": "Artista 001",
+     "plays": 74
+    },
+    {
+     "year": 2023,
+     "track": "Canción 004-04",
+     "artist": "Artista 004",
+     "plays": 46
+    },
+    {
+     "year": 2023,
+     "track": "Canción 003-06",
+     "artist": "Artista 003",
+     "plays": 43
+    },
+    {
+     "year": 2023,
+     "track": "Canción 003-10",
+     "artist": "Artista 003",
+     "plays": 40
+    },
+    {
+     "year": 2023,
+     "track": "Canción 003-03",
+     "artist": "Artista 003",
+     "plays": 40
+    },
+    {
+     "year": 2023,
+     "track": "Canción 001-02",
+     "artist": "Artista 001",
+     "plays": 40
+    },
+    {
+     "year": 2023,
+     "track": "Canción 003-04",
+     "artist": "Artista 003",
+     "plays": 37
+    },
+    {
+     "year": 2023,
+     "track": "Canción 007-07",
+     "artist": "Artista 007",
+     "plays": 36
+    },
+    {
+     "year": 2023,
+     "track": "Canción 003-09",
+     "artist": "Artista 003",
+     "plays": 35
+    },
+    {
+     "year": 2023,
+     "track": "Canción 006-05",
+     "artist": "Artista 006",
+     "plays": 35
+    },
+    {
+     "year": 2024,
+     "track": "Canción 001-03",
+     "artist": "Artista 001",
+     "plays": 87
+    },
+    {
+     "year": 2024,
+     "track": "Canción 004-04",
+     "artist": "Artista 004",
+     "plays": 40
+    },
+    {
+     "year": 2024,
+     "track": "Canción 003-03",
+     "artist": "Artista 003",
+     "plays": 38
+    },
+    {
+     "year": 2024,
+     "track": "Canción 003-10",
+     "artist": "Artista 003",
+     "plays": 37
+    },
+    {
+     "year": 2024,
+     "track": "Canción 003-09",
+     "artist": "Artista 003",
+     "plays": 34
+    },
+    {
+     "year": 2024,
+     "track": "Canción 003-06",
+     "artist": "Artista 003",
+     "plays": 32
+    },
+    {
+     "year": 2024,
+     "track": "Canción 003-01",
+     "artist": "Artista 003",
+     "plays": 30
+    },
+    {
+     "year": 2024,
+     "track": "Canción 005-01",
+     "artist": "Artista 005",
+     "plays": 29
+    },
+    {
+     "year": 2024,
+     "track": "Canción 001-02",
+     "artist": "Artista 001",
+     "plays": 28
+    },
+    {
+     "year": 2024,
+     "track": "Canción 003-04",
+     "artist": "Artista 003",
+     "plays": 27
+    },
+    {
+     "year": 2025,
+     "track": "Canción 001-03",
+     "artist": "Artista 001",
+     "plays": 70
+    },
+    {
+     "year": 2025,
+     "track": "Canción 003-06",
+     "artist": "Artista 003",
+     "plays": 45
+    },
+    {
+     "year": 2025,
+     "track": "Canción 003-04",
+     "artist": "Artista 003",
+     "plays": 35
+    },
+    {
+     "year": 2025,
+     "track": "Canción 003-03",
+     "artist": "Artista 003",
+     "plays": 32
+    },
+    {
+     "year": 2025,
+     "track": "Canción 003-10",
+     "artist": "Artista 003",
+     "plays": 31
+    },
+    {
+     "year": 2025,
+     "track": "Canción 001-02",
+     "artist": "Artista 001",
+     "plays": 31
+    },
+    {
+     "year": 2025,
+     "track": "Canción 007-09",
+     "artist": "Artista 007",
+     "plays": 30
+    },
+    {
+     "year": 2025,
+     "track": "Canción 003-09",
+     "artist": "Artista 003",
+     "plays": 29
+    },
+    {
+     "year": 2025,
+     "track": "Canción 010-03",
+     "artist": "Artista 010",
+     "plays": 28
+    },
+    {
+     "year": 2025,
+     "track": "Canción 006-09",
+     "artist": "Artista 006",
+     "plays": 26
+    }
+   ]
+  },
+  {
+   "id": "new_artists",
+   "type": "bar",
+   "title": "Artists heard for the first time",
+   "x": "year",
+   "series": [
+    {
+     "key": "new_artists",
+     "label": "New artists"
+    }
+   ],
+   "filter_key": null,
+   "data": [
+    {
+     "year": 2022,
+     "new_artists": 73
+    },
+    {
+     "year": 2023,
+     "new_artists": 15
+    },
+    {
+     "year": 2024,
+     "new_artists": 23
+    },
+    {
+     "year": 2025,
+     "new_artists": 9
+    }
+   ]
+  },
+  {
+   "id": "sessions",
+   "type": "line",
+   "title": "Median session length (minutes)",
+   "x": "year",
+   "series": [
+    {
+     "key": "median_session_min",
+     "label": "Minutes"
+    }
+   ],
+   "filter_key": null,
+   "data": [
+    {
+     "year": 2022,
+     "median_session_min": 34.4,
+     "sessions": 370
+    },
+    {
+     "year": 2023,
+     "median_session_min": 34.5,
+     "sessions": 405
+    },
+    {
+     "year": 2024,
+     "median_session_min": 35.8,
+     "sessions": 388
+    },
+    {
+     "year": 2025,
+     "median_session_min": 38.0,
+     "sessions": 382
+    }
+   ]
+  },
+  {
+   "id": "skips_by_hour",
+   "type": "line",
+   "title": "Skipped plays by hour (%)",
+   "x": "hour",
+   "series": [
+    {
+     "key": "skip_pct",
+     "label": "Skipped"
+    }
+   ],
+   "filter_key": null,
+   "data": [
+    {
+     "hour": "0",
+     "skip_pct": 21.2,
+     "plays": 410
+    },
+    {
+     "hour": "1",
+     "skip_pct": 25.6,
+     "plays": 289
+    },
+    {
+     "hour": "2",
+     "skip_pct": 19.4,
+     "plays": 129
+    },
+    {
+     "hour": "3",
+     "skip_pct": 21.0,
+     "plays": 100
+    },
+    {
+     "hour": "4",
+     "skip_pct": 30.4,
+     "plays": 23
+    },
+    {
+     "hour": "5",
+     "skip_pct": 24.6,
+     "plays": 126
+    },
+    {
+     "hour": "6",
+     "skip_pct": 23.2,
+     "plays": 319
+    },
+    {
+     "hour": "7",
+     "skip_pct": 24.6,
+     "plays": 954
+    },
+    {
+     "hour": "8",
+     "skip_pct": 23.8,
+     "plays": 1281
+    },
+    {
+     "hour": "9",
+     "skip_pct": 21.8,
+     "plays": 1282
+    },
+    {
+     "hour": "10",
+     "skip_pct": 22.1,
+     "plays": 1070
+    },
+    {
+     "hour": "11",
+     "skip_pct": 22.9,
+     "plays": 1043
+    },
+    {
+     "hour": "12",
+     "skip_pct": 26.1,
+     "plays": 922
+    },
+    {
+     "hour": "13",
+     "skip_pct": 25.0,
+     "plays": 895
+    },
+    {
+     "hour": "14",
+     "skip_pct": 21.2,
+     "plays": 961
+    },
+    {
+     "hour": "15",
+     "skip_pct": 24.8,
+     "plays": 920
+    },
+    {
+     "hour": "16",
+     "skip_pct": 23.8,
+     "plays": 1035
+    },
+    {
+     "hour": "17",
+     "skip_pct": 23.9,
+     "plays": 1189
+    },
+    {
+     "hour": "18",
+     "skip_pct": 24.1,
+     "plays": 1499
+    },
+    {
+     "hour": "19",
+     "skip_pct": 25.4,
+     "plays": 1644
+    },
+    {
+     "hour": "20",
+     "skip_pct": 23.0,
+     "plays": 1426
+    },
+    {
+     "hour": "21",
+     "skip_pct": 22.0,
+     "plays": 1110
+    },
+    {
+     "hour": "22",
+     "skip_pct": 26.2,
+     "plays": 1008
+    },
+    {
+     "hour": "23",
+     "skip_pct": 23.6,
+     "plays": 687
+    }
+   ]
+  },
+  {
+   "id": "skips_by_platform",
+   "type": "bar",
+   "title": "Skipped plays by platform (%)",
+   "x": "platform",
+   "series": [
+    {
+     "key": "skip_pct",
+     "label": "Skipped"
+    }
+   ],
+   "filter_key": null,
+   "data": [
+    {
+     "platform": "Android",
+     "skip_pct": 23.6,
+     "plays": 13249
+    },
+    {
+     "platform": "Web",
+     "skip_pct": 24.8,
+     "plays": 1379
+    },
+    {
+     "platform": "Windows",
+     "skip_pct": 23.6,
+     "plays": 5694
+    }
+   ]
+  },
+  {
+   "id": "skips_by_shuffle",
+   "type": "bar",
+   "title": "Skipped plays: shuffle vs. in order (%)",
+   "x": "shuffle",
+   "series": [
+    {
+     "key": "skip_pct",
+     "label": "Skipped"
+    }
+   ],
+   "filter_key": null,
+   "data": [
+    {
+     "shuffle": "In order",
+     "skip_pct": 15.7,
+     "plays": 9141
+    },
+    {
+     "shuffle": "Shuffle",
+     "skip_pct": 30.3,
+     "plays": 11181
+    }
+   ]
+  }
+ ],
+ "highlights": [
+  "2025 was the year with the most listening: 239 hours.",
+  "The busiest hour of the day is 19:00.",
+  "The longest streak is 39 days in a row with music.",
+  "30% of plays are skipped on shuffle, against 16% in order."
+ ],
+ "limitations": [
+  "Synthetic sample data. The numbers do not describe a real person.",
+  "Descriptive only: it shows habits, not their causes.",
+  "A skip is any play under 30 seconds.",
+  "Every artist counts as new in 2022, the first year of the history.",
+  "The first and last years may be incomplete. Podcasts are excluded."
+ ]
+}

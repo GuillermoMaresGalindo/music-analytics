@@ -13,13 +13,13 @@ SELECT
     track,
     -- El export trae modelo y versión del dispositivo; solo se conserva la familia.
     CASE
-        WHEN platform ILIKE '%partner%' OR platform ILIKE '%cast%' OR platform ILIKE '%tv%' THEN 'Otros'
+        WHEN platform ILIKE '%partner%' OR platform ILIKE '%cast%' OR platform ILIKE '%tv%' THEN 'Other'
         WHEN platform ILIKE '%web%' THEN 'Web'
         WHEN platform ILIKE '%android%' THEN 'Android'
         WHEN platform ILIKE '%ios%' OR platform ILIKE '%iphone%' OR platform ILIKE '%ipad%' THEN 'iOS'
         WHEN platform ILIKE '%windows%' THEN 'Windows'
         WHEN platform ILIKE '%os x%' OR platform ILIKE '%osx%' OR platform ILIKE '%mac%' THEN 'macOS'
-        ELSE 'Otros'
+        ELSE 'Other'
     END AS platform,
     shuffle,
     ms_played < getvariable('skip_ms') AS is_skip
@@ -103,7 +103,7 @@ UNION ALL
 SELECT 'platform', platform, count(*), 100 * avg(is_skip::INTEGER)
 FROM listens GROUP BY ALL
 UNION ALL
-SELECT 'shuffle', CASE WHEN shuffle THEN 'Aleatorio' ELSE 'En orden' END,
+SELECT 'shuffle', CASE WHEN shuffle THEN 'Shuffle' ELSE 'In order' END,
        count(*), 100 * avg(is_skip::INTEGER)
 FROM listens GROUP BY ALL
 ORDER BY dimension, try_cast(value AS INTEGER), value;

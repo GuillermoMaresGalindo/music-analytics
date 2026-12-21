@@ -1,0 +1,325 @@
+{
+ "project": "music-catalog",
+ "generated_at": "2026-12-21",
+ "source": "musicbrainz",
+ "kpis": [
+  {
+   "label": "Median song length in 2025",
+   "value": 204.0,
+   "unit": "s",
+   "delta": -16.8
+  },
+  {
+   "label": "Songs under 2:30 in 2025",
+   "value": 25.4,
+   "unit": "%",
+   "delta": 7.2
+  },
+  {
+   "label": "Median length change per year",
+   "value": -1.8,
+   "unit": "s",
+   "delta": null
+  },
+  {
+   "label": "Songs analyzed",
+   "value": 14213,
+   "unit": "",
+   "delta": null
+  }
+ ],
+ "charts": [
+  {
+   "id": "duration",
+   "type": "line",
+   "title": "Song length by release year (seconds)",
+   "x": "year",
+   "series": [
+    {
+     "key": "median_s",
+     "label": "Median"
+    },
+    {
+     "key": "mean_s",
+     "label": "Mean"
+    }
+   ],
+   "filter_key": null,
+   "data": [
+    {
+     "year": 2015,
+     "median_s": 220.8,
+     "median_s_low": 216.8,
+     "median_s_high": 226.2,
+     "mean_s": 245.9,
+     "q1_s": 173.2,
+     "q3_s": 285.9
+    },
+    {
+     "year": 2016,
+     "median_s": 222.0,
+     "median_s_low": 217.6,
+     "median_s_high": 226.1,
+     "mean_s": 240.9,
+     "q1_s": 169.8,
+     "q3_s": 281.0
+    },
+    {
+     "year": 2017,
+     "median_s": 224.0,
+     "median_s_low": 217.1,
+     "median_s_high": 229.0,
+     "mean_s": 248.0,
+     "q1_s": 168.5,
+     "q3_s": 293.6
+    },
+    {
+     "year": 2018,
+     "median_s": 215.4,
+     "median_s_low": 211.0,
+     "median_s_high": 220.0,
+     "mean_s": 240.1,
+     "q1_s": 154.6,
+     "q3_s": 288.0
+    },
+    {
+     "year": 2019,
+     "median_s": 218.8,
+     "median_s_low": 213.0,
+     "median_s_high": 223.0,
+     "mean_s": 242.8,
+     "q1_s": 165.9,
+     "q3_s": 286.0
+    },
+    {
+     "year": 2020,
+     "median_s": 213.9,
+     "median_s_low": 208.9,
+     "median_s_high": 218.3,
+     "mean_s": 237.2,
+     "q1_s": 161.2,
+     "q3_s": 281.2
+    },
+    {
+     "year": 2021,
+     "median_s": 211.1,
+     "median_s_low": 205.0,
+     "median_s_high": 217.0,
+     "mean_s": 232.6,
+     "q1_s": 160.2,
+     "q3_s": 270.4
+    },
+    {
+     "year": 2022,
+     "median_s": 207.7,
+     "median_s_low": 200.0,
+     "median_s_high": 214.0,
+     "mean_s": 230.8,
+     "q1_s": 156.0,
+     "q3_s": 277.0
+    },
+    {
+     "year": 2023,
+     "median_s": 211.0,
+     "median_s_low": 205.9,
+     "median_s_high": 217.0,
+     "mean_s": 234.4,
+     "q1_s": 157.6,
+     "q3_s": 285.2
+    },
+    {
+     "year": 2024,
+     "median_s": 210.1,
+     "median_s_low": 204.2,
+     "median_s_high": 215.3,
+     "mean_s": 236.9,
+     "q1_s": 156.0,
+     "q3_s": 283.0
+    },
+    {
+     "year": 2025,
+     "median_s": 204.0,
+     "median_s_low": 199.0,
+     "median_s_high": 208.2,
+     "mean_s": 232.2,
+     "q1_s": 149.6,
+     "q3_s": 275.4
+    }
+   ]
+  },
+  {
+   "id": "short_songs",
+   "type": "line",
+   "title": "Songs under 2:30 (%)",
+   "x": "year",
+   "series": [
+    {
+     "key": "short_pct",
+     "label": "Under 2:30"
+    }
+   ],
+   "filter_key": null,
+   "data": [
+    {
+     "year": 2015,
+     "short_pct": 18.2,
+     "short_pct_low": 16.0,
+     "short_pct_high": 20.3
+    },
+    {
+     "year": 2016,
+     "short_pct": 18.8,
+     "short_pct_low": 16.6,
+     "short_pct_high": 21.0
+    },
+    {
+     "year": 2017,
+     "short_pct": 19.4,
+     "short_pct_low": 17.3,
+     "short_pct_high": 21.6
+    },
+    {
+     "year": 2018,
+     "short_pct": 23.7,
+     "short_pct_low": 21.3,
+     "short_pct_high": 26.0
+    },
+    {
+     "year": 2019,
+     "short_pct": 19.5,
+     "short_pct_low": 17.4,
+     "short_pct_high": 21.6
+    },
+    {
+     "year": 2020,
+     "short_pct": 20.1,
+     "short_pct_low": 18.0,
+     "short_pct_high": 22.4
+    },
+    {
+     "year": 2021,
+     "short_pct": 21.3,
+     "short_pct_low": 19.0,
+     "short_pct_high": 23.6
+    },
+    {
+     "year": 2022,
+     "short_pct": 22.7,
+     "short_pct_low": 20.5,
+     "short_pct_high": 25.0
+    },
+    {
+     "year": 2023,
+     "short_pct": 22.0,
+     "short_pct_low": 19.7,
+     "short_pct_high": 24.3
+    },
+    {
+     "year": 2024,
+     "short_pct": 21.9,
+     "short_pct_low": 19.7,
+     "short_pct_high": 24.1
+    },
+    {
+     "year": 2025,
+     "short_pct": 25.4,
+     "short_pct_low": 23.0,
+     "short_pct_high": 27.9
+    }
+   ]
+  },
+  {
+   "id": "collaborations",
+   "type": "line",
+   "title": "Songs with two or more credited artists (%)",
+   "x": "year",
+   "series": [
+    {
+     "key": "collab_pct",
+     "label": "Collaborations"
+    }
+   ],
+   "filter_key": null,
+   "data": [
+    {
+     "year": 2015,
+     "collab_pct": 16.6,
+     "collab_pct_low": 14.4,
+     "collab_pct_high": 18.8
+    },
+    {
+     "year": 2016,
+     "collab_pct": 16.5,
+     "collab_pct_low": 14.4,
+     "collab_pct_high": 18.4
+    },
+    {
+     "year": 2017,
+     "collab_pct": 16.9,
+     "collab_pct_low": 14.8,
+     "collab_pct_high": 19.0
+    },
+    {
+     "year": 2018,
+     "collab_pct": 14.2,
+     "collab_pct_low": 12.3,
+     "collab_pct_high": 16.1
+    },
+    {
+     "year": 2019,
+     "collab_pct": 16.2,
+     "collab_pct_low": 14.2,
+     "collab_pct_high": 18.2
+    },
+    {
+     "year": 2020,
+     "collab_pct": 16.2,
+     "collab_pct_low": 14.3,
+     "collab_pct_high": 18.2
+    },
+    {
+     "year": 2021,
+     "collab_pct": 14.9,
+     "collab_pct_low": 13.0,
+     "collab_pct_high": 16.7
+    },
+    {
+     "year": 2022,
+     "collab_pct": 15.0,
+     "collab_pct_low": 13.1,
+     "collab_pct_high": 17.0
+    },
+    {
+     "year": 2023,
+     "collab_pct": 15.4,
+     "collab_pct_low": 13.6,
+     "collab_pct_high": 17.5
+    },
+    {
+     "year": 2024,
+     "collab_pct": 16.7,
+     "collab_pct_low": 14.8,
+     "collab_pct_high": 18.7
+    },
+    {
+     "year": 2025,
+     "collab_pct": 17.1,
+     "collab_pct_low": 15.0,
+     "collab_pct_high": 19.3
+    }
+   ]
+  }
+ ],
+ "highlights": [
+  "The median song went from 3:41 in 2015 to 3:24 in 2025.",
+  "Median length fell by about 1.8 seconds per year (95% CI -2.3 to -1.3).",
+  "The share of songs under 2:30 rose by about 0.5 points per year (95% CI +0.3 to +0.7).",
+  "The share of collaborations shows no clear trend (95% CI -0.2 to +0.2 points per year)."
+ ],
+ "limitations": [
+  "MusicBrainz is edited by a community. This describes what gets catalogued, not what people listen to most.",
+  "Each year is a random sample, so yearly values carry sampling error. Confidence intervals cover that error only.",
+  "Recordings with no duration are dropped: 8.4% in 2015 and 4.2% in 2025.",
+  "Release year is the earliest date known to MusicBrainz and may change as it is edited."
+ ]
+}

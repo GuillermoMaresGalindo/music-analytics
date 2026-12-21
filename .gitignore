@@ -1,5 +1,6 @@
 data/raw/*
 !data/raw/.gitkeep
+output/sample/
 .env
 .venv/
 __pycache__/

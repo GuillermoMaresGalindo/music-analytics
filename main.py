@@ -3,28 +3,33 @@ from pathlib import Path
 
 import yaml
 
-from src import catalog, listening, musicbrainz
+from src import catalog, insights, listening, musicbrainz
 
 ROOT = Path(__file__).resolve().parent
 RAW = ROOT / "data" / "raw"
 SAMPLE = ROOT / "data" / "sample"
+OUTPUT = ROOT / "output"
 
 
-def run_catalog(config, sample):
+def run_catalog(config, sample, output):
     if sample:
-        raw_dir = SAMPLE / "catalog"
+        raw_dir, source = SAMPLE / "catalog", "sample"
     else:
-        raw_dir = RAW / "catalog"
+        raw_dir, source = RAW / "catalog", "musicbrainz"
         musicbrainz.collect(config, raw_dir)
-    catalog.print_summary(catalog.analyze(config, raw_dir))
+    result = catalog.analyze(config, raw_dir)
+    catalog.print_summary(result)
+    insights.write(insights.build_catalog(result, source), output / "catalog.json")
 
 
-def run_listening(config, sample):
+def run_listening(config, sample, output):
     zip_paths = [] if sample else sorted(RAW.glob("*.zip"))
     source = "personal" if zip_paths else "sample"
     if not zip_paths:
         zip_paths = [SAMPLE / "listening" / "my_spotify_data.zip"]
-    listening.print_summary(listening.analyze(config, zip_paths), source)
+    result = listening.analyze(config, zip_paths)
+    listening.print_summary(result, source)
+    insights.write(insights.build_listening(result, source), output / "listening.json")
 
 
 def main():
@@ -34,10 +39,12 @@ def main():
     args = parser.parse_args()
 
     config = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
+    # La muestra va a una carpeta aparte para no pisar los resultados reales.
+    output = OUTPUT / "sample" if args.sample else OUTPUT
     if args.module in ("catalog", "all"):
-        run_catalog(config, args.sample)
+        run_catalog(config, args.sample, output)
     if args.module in ("listening", "all"):
-        run_listening(config, args.sample)
+        run_listening(config, args.sample, output)
 
 
 if __name__ == "__main__":
