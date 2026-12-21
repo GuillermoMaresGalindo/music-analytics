@@ -1,0 +1,13 @@
+seed: 42
+
+catalog:
+  years: [2015, 2025]        # inclusivo
+  queries_per_year: 24       # cada consulta trae unas 50-60 grabaciones al azar
+  min_duration_s: 30         # fuera de este rango se descarta como extremo
+  max_duration_s: 1200
+  short_song_s: 150          # "canción corta" = menos de 2:30
+
+listening:
+  timezone: America/Monterrey  # el export viene en UTC
+  skip_ms: 30000
+  session_gap_min: 30
