@@ -7,6 +7,20 @@ Two small, reproducible analyses about music:
 
 Each analysis writes one JSON file with KPIs, charts, highlights and limitations, ready for a website to display.
 
+## About the data
+
+| | |
+|---|---|
+| Source | [MusicBrainz](https://musicbrainz.org), an open music encyclopedia edited by volunteers |
+| Access | Public [web API](https://musicbrainz.org/doc/MusicBrainz_API), no account needed |
+| Downloaded | December 21, 2026 |
+| One record | One recording: a specific version of a song, with its length, artists and first release date |
+| Used here | A random sample of 14,213 songs first released from 2015 to 2025, after cleaning |
+
+**Check it yourself.** The random seed is in `config.yaml`, so `python main.py catalog` asks MusicBrainz for the same groups of recordings. Any recording can be opened at `musicbrainz.org/recording/<id>`.
+
+**Test files.** `data/sample/` holds generated files used only to run the tests without a network. No published result uses them, and a test fails if one does.
+
 ## Results: catalog
 
 From 14,213 songs, after cleaning:
@@ -18,7 +32,7 @@ From 14,213 songs, after cleaning:
 
 ## Results: my listening
 
-`output/listening.json` currently contains **synthetic sample data** (`"source": "sample"`). It shows that the pipeline works and says nothing about a real person. The source changes to `personal` when the analysis runs on a real export.
+Not published yet. The code is ready and waits for a real Spotify export.
 
 ## Run it
 
@@ -29,7 +43,7 @@ python -m venv .venv
 source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
-python main.py all --sample    # synthetic data, no network or credentials
+python main.py all --sample    # test files, no network or credentials
 python -m pytest
 ```
 
@@ -41,7 +55,7 @@ python main.py listening       # reads data/raw/*.zip
 ```
 
 - **Catalog:** makes at least 264 requests, no faster than one per second. Responses are saved in `data/raw/`, so an interrupted run continues where it stopped. MusicBrainz changes over time, so a new download may give slightly different numbers.
-- **Listening:** request the *Extended streaming history* from Spotify's account privacy page and put the zip in `data/raw/`. Without a zip, the command uses the synthetic sample.
+- **Listening:** request the *Extended streaming history* from Spotify's account privacy page and put the zip in `data/raw/`. Without a zip, the command writes nothing.
 
 Years, sample size and thresholds are in `config.yaml`.
 
@@ -75,6 +89,4 @@ Spotify export  ──> data/raw/ ──┘
 - Recordings with no duration went from 8.4% in 2015 to 4.2% in 2025, which could affect the trend.
 - The listening analysis is descriptive: it shows habits, not their causes.
 
-## Data source
-
-Catalog data comes from [MusicBrainz](https://musicbrainz.org). This project is not affiliated with MusicBrainz or Spotify.
+This project is not affiliated with MusicBrainz or Spotify.

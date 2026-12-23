@@ -23,10 +23,13 @@ def run_catalog(config, sample, output):
 
 
 def run_listening(config, sample, output):
-    zip_paths = [] if sample else sorted(RAW.glob("*.zip"))
-    source = "personal" if zip_paths else "sample"
-    if not zip_paths:
-        zip_paths = [SAMPLE / "listening" / "my_spotify_data.zip"]
+    if sample:
+        zip_paths, source = [SAMPLE / "listening" / "my_spotify_data.zip"], "sample"
+    else:
+        zip_paths, source = sorted(RAW.glob("*.zip")), "personal"
+        if not zip_paths:
+            print("Mi música: falta el export de Spotify en data/raw/. No se generó nada.")
+            return
     result = listening.analyze(config, zip_paths)
     listening.print_summary(result, source)
     insights.write(insights.build_listening(result, source), output / "listening.json")

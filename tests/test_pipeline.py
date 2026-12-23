@@ -30,12 +30,27 @@ def sample_output(tmp_path_factory):
     return output
 
 
-@pytest.fixture(params=["sample/catalog", "sample/listening", "published/catalog", "published/listening"])
+@pytest.fixture(params=["sample/catalog", "sample/listening", "published/catalog"])
 def insights_text(request, sample_output):
     """Los JSON recién generados con la muestra y los que están versionados en output/."""
     kind, name = request.param.split("/")
     folder = sample_output if kind == "sample" else main.OUTPUT
     return (folder / f"{name}.json").read_text(encoding="utf-8")
+
+
+# --- Origen de los datos ---
+
+
+def test_published_json_uses_real_data():
+    for path in main.OUTPUT.glob("*.json"):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        assert data["source"] in {"musicbrainz", "personal"}, path.name
+
+
+def test_listening_without_export_writes_nothing(tmp_path, monkeypatch):
+    monkeypatch.setattr(main, "RAW", tmp_path / "raw")
+    main.run_listening(CONFIG, False, tmp_path)
+    assert not (tmp_path / "listening.json").exists()
 
 
 # --- Contrato y privacidad ---
